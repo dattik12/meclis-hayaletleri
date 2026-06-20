@@ -1,0 +1,601 @@
+vekil_adi,parti,sehir,cinsiyet,dogum_yili,egitim,meslek
+ÖMER ÇELIK,AK Parti,Adana,Erkek,NA,NA,NA
+AHMET ZENBILCI,AK Parti,Adana,Erkek,NA,NA,NA
+SUNAY KARAMIK,AK Parti,Adana,Erkek,NA,NA,NA
+ABDULLAH DOĞRU,AK Parti,Adana,Erkek,NA,NA,NA
+FARUK AYTEK,AK Parti,Adana,Erkek,NA,NA,NA
+ORHAN SÜMER,CHP,Adana,Kadın,NA,NA,NA
+MÜZEYYEN ŞEVKIN,CHP,Adana,Erkek,NA,NA,NA
+BURHANETTIN BULUT,CHP,Adana,Erkek,NA,NA,NA
+SADULLAH KISACIK,CHP,Adana,Erkek,NA,NA,NA
+AYHAN BARUT,CHP,Adana,Kadın,NA,NA,NA
+MUHARREM VARLI,MHP,Adana,Erkek,NA,NA,NA
+AYŞE SIBEL ERSOY,MHP,Adana,Kadın,NA,NA,NA
+AYYÜCE TÜRKEŞ TAŞ,İYİ Parti,Adana,Kadın,NA,NA,NA
+BILAL BILICI,İYİ Parti,Adana,Erkek,NA,NA,NA
+TÜLAY HATIMOĞULLARI ORUÇ,DEM Parti,Adana,Erkek,NA,NA,NA
+RESUL KURT,AK Parti,Adıyaman,Erkek,NA,NA,NA
+İSHAK ŞAN,AK Parti,Adıyaman,Erkek,NA,NA,NA
+MUSTAFA ALKAYIŞ,AK Parti,Adıyaman,Kadın,NA,NA,NA
+HÜSEYIN ÖZHAN,AK Parti,Adıyaman,Erkek,NA,NA,NA
+ABDURRAHMAN TUTDERE,CHP,Adıyaman,Erkek,NA,NA,NA
+ALI ÖZKAYA,AK Parti,Afyonkarahisar,Erkek,NA,NA,NA
+İBRAHIM YURDUNUSEVEN,AK Parti,Afyonkarahisar,Erkek,NA,NA,NA
+HASAN ARSLAN,AK Parti,Afyonkarahisar,Erkek,NA,NA,NA
+BURCU KÖKSAL,CHP,Afyonkarahisar,Erkek,NA,NA,NA
+MEHMET TAYTAK,MHP,Afyonkarahisar,Erkek,NA,NA,NA
+HAKAN ŞEREF OLGUN,İYİ Parti,Afyonkarahisar,Erkek,NA,NA,NA
+SIRRI SAKIK,DEM Parti,Ağrı,Erkek,NA,NA,NA
+NEJLA DEMIR,DEM Parti,Ağrı,Kadın,NA,NA,NA
+HEVAL BOZDAĞ,DEM Parti,Ağrı,Erkek,NA,NA,NA
+RUKEN KILERCI,AK Parti,Ağrı,Erkek,NA,NA,NA
+CENGIZ AYDOĞDU,AK Parti,Aksaray,Erkek,NA,NA,NA
+HÜSEYIN ALTINSOY,AK Parti,Aksaray,Erkek,NA,NA,NA
+RAMAZAN KAŞLI,MHP,Aksaray,Erkek,NA,NA,NA
+TURAN YALDIR,İYİ Parti,Aksaray,Erkek,NA,NA,NA
+HALUK İPEK,AK Parti,Amasya,Erkek,NA,NA,NA
+HASAN ÇILEZ,AK Parti,Amasya,Erkek,NA,NA,NA
+REŞAT KARAGÖZ,CHP,Amasya,Erkek,NA,NA,NA
+GAMZE TAŞÇIER,CHP,Ankara (I),Kadın,NA,NA,NA
+DENIZ DEMIR,CHP,Ankara (I),Erkek,NA,NA,NA
+OKAN KONURALP,CHP,Ankara (I),Erkek,NA,NA,NA
+SADULLAH ERGIN,CHP,Ankara (I),Erkek,NA,NA,NA
+MUSTAFA NEDIM YAMALI,CHP,Ankara (I),Kadın,NA,NA,NA
+ALIYE TIMISI ERSEVER,CHP,Ankara (I),Kadın,NA,NA,NA
+YILDIRIM TUĞRUL TÜRKEŞ,AK Parti,Ankara (I),Erkek,NA,NA,NA
+JÜLIDE SARIEROĞLU,AK Parti,Ankara (I),Kadın,NA,NA,NA
+MURAT ALPARSLAN,AK Parti,Ankara (I),Erkek,NA,NA,NA
+ZEHRANUR AYDEMIR,AK Parti,Ankara (I),Kadın,NA,NA,NA
+KORAY AYDIN,İYİ Parti,Ankara (I),Erkek,NA,NA,NA
+AHMET EŞREF FAKIBABA,İYİ Parti,Ankara (I),Erkek,NA,NA,NA
+MEVLÜT KARAKAYA,MHP,Ankara (I),Erkek,NA,NA,NA
+VEDAT BILGIN,AK Parti,Ankara (Ii),Erkek,NA,NA,NA
+LÜTFIYE SELVA ÇAM,AK Parti,Ankara (Ii),Kadın,NA,NA,NA
+ORHAN YEGIN,AK Parti,Ankara (Ii),Kadın,NA,NA,NA
+ZEYNEP YILDIZ,AK Parti,Ankara (Ii),Erkek,NA,NA,NA
+OSMAN GÖKÇEK,AK Parti,Ankara (Ii),Erkek,NA,NA,NA
+KURTCAN ÇELEBI,AK Parti,Ankara (Ii),Kadın,NA,NA,NA
+MURAT EMIR,CHP,Ankara (Ii),Erkek,NA,NA,NA
+İDRIS ŞAHIN,CHP,Ankara (Ii),Erkek,NA,NA,NA
+SEMRA DINÇER,CHP,Ankara (Ii),Kadın,NA,NA,NA
+SADIR DURMAZ,MHP,Ankara (Ii),Erkek,NA,NA,NA
+ADNAN BEKER,İYİ Parti,Ankara (Ii),Erkek,NA,NA,NA
+FUAT OKTAY,AK Parti,Ankara (Iii),Erkek,NA,NA,NA
+LEYLA ŞAHIN USTA,AK Parti,Ankara (Iii),Kadın,NA,NA,NA
+ÖMER İLERI,AK Parti,Ankara (Iii),Erkek,NA,NA,NA
+ASUMAN ERDOĞAN,AK Parti,Ankara (Iii),Erkek,NA,NA,NA
+AHMET FETHAN BAYKOÇ,AK Parti,Ankara (Iii),Erkek,NA,NA,NA
+TEKIN BINGÖL,CHP,Ankara (Iii),Erkek,NA,NA,NA
+UMUT AKDOĞAN,CHP,Ankara (Iii),Erkek,NA,NA,NA
+MESUT DOĞAN,CHP,Ankara (Iii),Erkek,NA,NA,NA
+AYLIN YAMAN,CHP,Ankara (Iii),Kadın,NA,NA,NA
+YÜKSEL ARSLAN,İYİ Parti,Ankara (Iii),Erkek,NA,NA,NA
+KÜRŞAD ZORLU,İYİ Parti,Ankara (Iii),Erkek,NA,NA,NA
+YAŞAR YILDIRIM,MHP,Ankara (Iii),Erkek,NA,NA,NA
+MEVLÜT ÇAVUŞOĞLU,AK Parti,Antalya,Erkek,NA,NA,NA
+MUSTAFA KÖSE,AK Parti,Antalya,Kadın,NA,NA,NA
+TUBA VURAL ÇOKAL,AK Parti,Antalya,Kadın,NA,NA,NA
+KEMAL ÇELIK,AK Parti,Antalya,Erkek,NA,NA,NA
+ATAY USLU,AK Parti,Antalya,Erkek,NA,NA,NA
+İBRAHIM ETHEM TAŞ,AK Parti,Antalya,Erkek,NA,NA,NA
+SURURI ÇORABATIR,CHP,Antalya,Erkek,NA,NA,NA
+CAVIT ARI,CHP,Antalya,Erkek,NA,NA,NA
+ALIYE COŞAR,CHP,Antalya,Kadın,NA,NA,NA
+SERAP YAZICI ÖZBUDUN,CHP,Antalya,Erkek,NA,NA,NA
+ŞERAFETTIN KILIÇ,CHP,Antalya,Erkek,NA,NA,NA
+MUSTAFA ERDEM,CHP,Antalya,Kadın,NA,NA,NA
+ABDURRAHMAN BAŞKAN,MHP,Antalya,Erkek,NA,NA,NA
+HILMI DURGUN,MHP,Antalya,Erkek,NA,NA,NA
+UĞUR POYRAZ,İYİ Parti,Antalya,Erkek,NA,NA,NA
+AYKUT KAYA,İYİ Parti,Antalya,Erkek,NA,NA,NA
+HAKKI SARUHAN ORUÇ,DEM Parti,Antalya,Erkek,NA,NA,NA
+KAAN KOÇ,AK Parti,Ardahan,Erkek,NA,NA,NA
+ÖZGÜR ERDEM İNCESU,CHP,Ardahan,Erkek,NA,NA,NA
+FARUK ÇELIK,AK Parti,Artvin,Erkek,NA,NA,NA
+UĞUR BAYRAKTUTAN,CHP,Artvin,Erkek,NA,NA,NA
+BÜLENT TEZCAN,CHP,Aydın,Erkek,NA,NA,NA
+HÜSEYIN YILDIZ,CHP,Aydın,Erkek,NA,NA,NA
+SÜLEYMAN BÜLBÜL,CHP,Aydın,Erkek,NA,NA,NA
+EVRIM KARAKOZ,CHP,Aydın,Erkek,NA,NA,NA
+MUSTAFA SAVAŞ,AK Parti,Aydın,Kadın,NA,NA,NA
+SEDA SARIBAŞ,AK Parti,Aydın,Kadın,NA,NA,NA
+ÖMER ÖZMEN,AK Parti,Aydın,Erkek,NA,NA,NA
+ÖMER KARAKAŞ,İYİ Parti,Aydın,Erkek,NA,NA,NA
+İSMAIL OK,AK Parti,Balıkesir,Erkek,NA,NA,NA
+BELGIN UYGUR,AK Parti,Balıkesir,Erkek,NA,NA,NA
+MUSTAFA CANBEY,AK Parti,Balıkesir,Kadın,NA,NA,NA
+ALI TAYLAN ÖZTAYLAN,AK Parti,Balıkesir,Erkek,NA,NA,NA
+ENSAR AYTEKIN,CHP,Balıkesir,Erkek,NA,NA,NA
+SERKAN SARI,CHP,Balıkesir,Erkek,NA,NA,NA
+BURAK DALGIN,CHP,Balıkesir,Erkek,NA,NA,NA
+EKREM GÖKAY YÜKSEL,MHP,Balıkesir,Erkek,NA,NA,NA
+TURHAN ÇÖMEZ,İYİ Parti,Balıkesir,Kadın,NA,NA,NA
+YUSUF ZIYA ALDATMAZ,AK Parti,Bartın,Erkek,NA,NA,NA
+AYSU BANKOĞLU,CHP,Bartın,Erkek,NA,NA,NA
+KESKIN BAYINDIR,DEM Parti,Batman,Erkek,NA,NA,NA
+ZEYNEP ODUNCU,DEM Parti,Batman,Erkek,NA,NA,NA
+MEHMET RÜŞTÜ TIRYAKI,DEM Parti,Batman,Erkek,NA,NA,NA
+FERHAT NASIROĞLU,AK Parti,Batman,Erkek,NA,NA,NA
+SERKAN RAMANLI,AK Parti,Batman,Erkek,NA,NA,NA
+ORHAN ATEŞ,AK Parti,Bayburt,Kadın,NA,NA,NA
+HALIL ELDEMIR,AK Parti,Bilecik,Erkek,NA,NA,NA
+YAŞAR TÜZÜN,CHP,Bilecik,Erkek,NA,NA,NA
+FEYZI BERDIBEK,AK Parti,Bingöl,Erkek,NA,NA,NA
+ZEKI KORKUTATA,AK Parti,Bingöl,Erkek,NA,NA,NA
+ÖMER FARUK HÜLAKÜ,DEM Parti,Bingöl,Erkek,NA,NA,NA
+HÜSEYIN OLAN,DEM Parti,Bitlis,Erkek,NA,NA,NA
+SEMRA ÇAĞLAR GÖKALP,DEM Parti,Bitlis,Kadın,NA,NA,NA
+TURAN BEDIRHANOĞLU,AK Parti,Bitlis,Erkek,NA,NA,NA
+YÜKSEL COŞKUNYÜREK,AK Parti,Bolu,Erkek,NA,NA,NA
+TÜRKER ATEŞ,CHP,Bolu,Erkek,NA,NA,NA
+İSMAIL AKGÜL,MHP,Bolu,Erkek,NA,NA,NA
+ADEM KORKMAZ,AK Parti,Burdur,Erkek,NA,NA,NA
+MUSTAFA OĞUZ,AK Parti,Burdur,Kadın,NA,NA,NA
+İZZET AKBULUT,CHP,Burdur,Erkek,NA,NA,NA
+EFKAN ALA,AK Parti,Bursa (I),Erkek,NA,NA,NA
+REFIK ÖZEN,AK Parti,Bursa (I),Erkek,NA,NA,NA
+AHMET KILIÇ,AK Parti,Bursa (I),Erkek,NA,NA,NA
+EMINE YAVUZ GÖZGEÇ,AK Parti,Bursa (I),Kadın,NA,NA,NA
+MUSTAFA YAVUZ,AK Parti,Bursa (I),Kadın,NA,NA,NA
+KAYIHAN PALA,CHP,Bursa (I),Kadın,NA,NA,NA
+NURHAYAT ALTACA KAYIŞOĞLU,CHP,Bursa (I),Erkek,NA,NA,NA
+MEHMET ATMACA,CHP,Bursa (I),Erkek,NA,NA,NA
+İSMET BÜYÜKATAMAN,MHP,Bursa (I),Erkek,NA,NA,NA
+YÜKSEL SELÇUK TÜRKOĞLU,İYİ Parti,Bursa (I),Erkek,NA,NA,NA
+MUSTAFA VARANK,AK Parti,Bursa (Ii),Kadın,NA,NA,NA
+AYHAN SALMAN,AK Parti,Bursa (Ii),Kadın,NA,NA,NA
+OSMAN MESTEN,AK Parti,Bursa (Ii),Erkek,NA,NA,NA
+EMEL GÖZÜKARA DURMAZ,AK Parti,Bursa (Ii),Erkek,NA,NA,NA
+MUHAMMET MÜFIT AYDIN,AK Parti,Bursa (Ii),Erkek,NA,NA,NA
+HASAN ÖZTÜRK,CHP,Bursa (Ii),Erkek,NA,NA,NA
+CEMALETTIN KANI TORUN,CHP,Bursa (Ii),Erkek,NA,NA,NA
+ORHAN SARIBAL,CHP,Bursa (Ii),Kadın,NA,NA,NA
+FEVZI ZIRHLIOĞLU,MHP,Bursa (Ii),Erkek,NA,NA,NA
+HASAN TOKTAŞ,İYİ Parti,Bursa (Ii),Erkek,NA,NA,NA
+İSMET GÜNEŞHAN,CHP,Çanakkale,Erkek,NA,NA,NA
+ÖZGÜR CEYLAN,CHP,Çanakkale,Erkek,NA,NA,NA
+AYHAN GIDER,AK Parti,Çanakkale,Kadın,NA,NA,NA
+RIDVAN UZ,İYİ Parti,Çanakkale,Erkek,NA,NA,NA
+MUHAMMET EMIN AKBAŞOĞLU,AK Parti,Çankırı,Erkek,NA,NA,NA
+PELIN YILIK,MHP,Çankırı,Kadın,NA,NA,NA
+YUSUF AHLATÇI,AK Parti,Çorum,Erkek,NA,NA,NA
+OĞUZHAN KAYA,AK Parti,Çorum,Kadın,NA,NA,NA
+MEHMET TAHTASIZ,CHP,Çorum,Erkek,NA,NA,NA
+VAHIT KAYRICI,MHP,Çorum,Erkek,NA,NA,NA
+CAHIT ÖZKAN,AK Parti,Denizli,Erkek,NA,NA,NA
+ŞAHIN TIN,AK Parti,Denizli,Erkek,NA,NA,NA
+NILGÜN ÖK,AK Parti,Denizli,Erkek,NA,NA,NA
+GÜLIZAR BIÇER KARACA,CHP,Denizli,Erkek,NA,NA,NA
+ŞEREF ARPACI,CHP,Denizli,Erkek,NA,NA,NA
+SEMA SILKIN ÜN,CHP,Denizli,Kadın,NA,NA,NA
+YASIN ÖZTÜRK,İYİ Parti,Denizli,Erkek,NA,NA,NA
+BERDAN ÖZTÜRK,DEM Parti,Diyarbakır,Erkek,NA,NA,NA
+HALIDE TÜRKOĞLU,DEM Parti,Diyarbakır,Kadın,NA,NA,NA
+OSMAN CENGIZ ÇANDAR,DEM Parti,Diyarbakır,Erkek,NA,NA,NA
+ADALET KAYA,DEM Parti,Diyarbakır,Erkek,NA,NA,NA
+SERHAT EREN,DEM Parti,Diyarbakır,Erkek,NA,NA,NA
+SEVILAY ÇELENK ÖZEN,DEM Parti,Diyarbakır,Erkek,NA,NA,NA
+MEHMET KAMAÇ,DEM Parti,Diyarbakır,Erkek,NA,NA,NA
+CEYLAN AKÇA CUPOLO,DEM Parti,Diyarbakır,Erkek,NA,NA,NA
+MEHMET GALIP ENSARIOĞLU,AK Parti,Diyarbakır,Erkek,NA,NA,NA
+MEHMET SAIT YAZ,AK Parti,Diyarbakır,Erkek,NA,NA,NA
+SUNA KEPOLU ATAMAN,AK Parti,Diyarbakır,Kadın,NA,NA,NA
+MUSTAFA SEZGIN TANRIKULU,CHP,Diyarbakır,Kadın,NA,NA,NA
+AYŞE KEŞIR,AK Parti,Düzce,Kadın,NA,NA,NA
+ERCAN ÖZTÜRK,AK Parti,Düzce,Kadın,NA,NA,NA
+TALIH ÖZCAN,CHP,Düzce,Erkek,NA,NA,NA
+EDIZ ÜN,CHP,Edirne,Erkek,NA,NA,NA
+AHMET BARAN YAZGAN,CHP,Edirne,Erkek,NA,NA,NA
+FATMA AKSAL,AK Parti,Edirne,Kadın,NA,NA,NA
+MEHMET AKALIN,İYİ Parti,Edirne,Erkek,NA,NA,NA
+EROL KELEŞ,AK Parti,Elazığ,Erkek,NA,NA,NA
+EJDER AÇIKKAPI,AK Parti,Elazığ,Erkek,NA,NA,NA
+MAHMUT RIDVAN NAZIRLI,AK Parti,Elazığ,Erkek,NA,NA,NA
+GÜRSEL EROL,CHP,Elazığ,Erkek,NA,NA,NA
+SEMIH IŞIKVER,MHP,Elazığ,Erkek,NA,NA,NA
+SÜLEYMAN KARAMAN,AK Parti,Erzincan,Erkek,NA,NA,NA
+MUSTAFA SARIGÜL,CHP,Erzincan,Kadın,NA,NA,NA
+SELAMI ALTINOK,AK Parti,Erzurum,Erkek,NA,NA,NA
+FATMA ÖNCÜ,AK Parti,Erzurum,Kadın,NA,NA,NA
+MEHMET EMIN ÖZ,AK Parti,Erzurum,Erkek,NA,NA,NA
+ABDURRAHIM FIRAT,AK Parti,Erzurum,Erkek,NA,NA,NA
+KAMIL AYDIN,MHP,Erzurum,Erkek,NA,NA,NA
+MERAL DANIŞ BEŞTAŞ,DEM Parti,Erzurum,Erkek,NA,NA,NA
+UTKU ÇAKIRÖZER,CHP,Eskişehir,Erkek,NA,NA,NA
+JALE NUR SÜLLÜ,CHP,Eskişehir,Kadın,NA,NA,NA
+İBRAHIM ARSLAN,CHP,Eskişehir,Erkek,NA,NA,NA
+FATIH DÖNMEZ,AK Parti,Eskişehir,Erkek,NA,NA,NA
+AYŞEN GÜRCAN,AK Parti,Eskişehir,Erkek,NA,NA,NA
+İDRIS NEBI HATIPOĞLU,İYİ Parti,Eskişehir,Erkek,NA,NA,NA
+ABDULHAMIT GÜL,AK Parti,Gaziantep,Erkek,NA,NA,NA
+MEHMET EYUP ÖZKEÇECI,AK Parti,Gaziantep,Erkek,NA,NA,NA
+ALI ŞAHIN,AK Parti,Gaziantep,Erkek,NA,NA,NA
+DERYA BAKBAK,AK Parti,Gaziantep,Kadın,NA,NA,NA
+MESUT BOZATLI,AK Parti,Gaziantep,Erkek,NA,NA,NA
+ŞEHZADE DEMIR,AK Parti,Gaziantep,Kadın,NA,NA,NA
+İRFAN ÇELIKASLAN,AK Parti,Gaziantep,Erkek,NA,NA,NA
+BÜNYAMIN BOZGEYIK,AK Parti,Gaziantep,Erkek,NA,NA,NA
+HASAN ÖZTÜRKMEN,CHP,Gaziantep,Erkek,NA,NA,NA
+MELIH MERIÇ,CHP,Gaziantep,Erkek,NA,NA,NA
+ERTUĞRUL KAYA,CHP,Gaziantep,Erkek,NA,NA,NA
+SERMET ATAY,MHP,Gaziantep,Erkek,NA,NA,NA
+MEHMET MUSTAFA GÜRBAN,İYİ Parti,Gaziantep,Erkek,NA,NA,NA
+SEVDA KARACA DEMIR,DEM Parti,Gaziantep,Kadın,NA,NA,NA
+NAZIM ELMAS,AK Parti,Giresun,Erkek,NA,NA,NA
+ALI TEMÜR,AK Parti,Giresun,Erkek,NA,NA,NA
+ELVAN IŞIK GEZMIŞ,CHP,Giresun,Erkek,NA,NA,NA
+ERTUĞRUL GAZI KONAL,MHP,Giresun,Erkek,NA,NA,NA
+CELALETTIN KÖSE,AK Parti,Gümüşhane,Erkek,NA,NA,NA
+MUSA KÜÇÜK,MHP,Gümüşhane,Kadın,NA,NA,NA
+VEZIR COŞKUN PARLAK,DEM Parti,Hakkâri,Erkek,NA,NA,NA
+ÖZNUR BARTIN,DEM Parti,Hakkâri,Kadın,NA,NA,NA
+ONUR DÜŞÜNMEZ,DEM Parti,Hakkâri,Kadın,NA,NA,NA
+ADEM YEŞILDAL,AK Parti,Hatay,Erkek,NA,NA,NA
+ABDULKADIR ÖZEL,AK Parti,Hatay,Erkek,NA,NA,NA
+HÜSEYIN YAYMAN,AK Parti,Hatay,Erkek,NA,NA,NA
+KEMAL KARAHAN,AK Parti,Hatay,Erkek,NA,NA,NA
+MEHMET GÜZELMANSUR,CHP,Hatay,Erkek,NA,NA,NA
+NERMIN YILDIRIM KARA,CHP,Hatay,Erkek,NA,NA,NA
+SERVET MULLAOĞLU,CHP,Hatay,Erkek,NA,NA,NA
+NECMETTIN ÇALIŞKAN,CHP,Hatay,Erkek,NA,NA,NA
+LÜTFI KAŞIKÇI,MHP,Hatay,Erkek,NA,NA,NA
+ADNAN ŞEFIK ÇIRKIN,İYİ Parti,Hatay,Erkek,NA,NA,NA
+ŞERAFETTIN CAN ATALAY,TİP,Hatay,Erkek,NA,NA,NA
+CANTÜRK ALAGÖZ,AK Parti,Iğdır,Erkek,NA,NA,NA
+YILMAZ HUN,DEM Parti,Iğdır,Erkek,NA,NA,NA
+MEHMET UĞUR GÖKGÖZ,AK Parti,Isparta,Erkek,NA,NA,NA
+OSMAN ZABUN,AK Parti,Isparta,Erkek,NA,NA,NA
+HIKMET YALIM HALICI,CHP,Isparta,Erkek,NA,NA,NA
+HASAN BASRI SÖNMEZ,MHP,Isparta,Erkek,NA,NA,NA
+MURAT KURUM,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+ERKAN KANDEMIR,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+HASAN TURAN,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+MÜŞERREF PERVIN TUBA DURGUT,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+HULUSI ŞENTÜRK,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+MUSTAFA HULKI CEVIZOĞLU,AK Parti,İstanbul (I),Kadın,NA,NA,NA
+TUĞBA IŞIK ERCAN,AK Parti,İstanbul (I),Kadın,NA,NA,NA
+İSMAIL ERDEM,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+YAHYA ÇELIK,AK Parti,İstanbul (I),Kadın,NA,NA,NA
+BEHIYE EKER,AK Parti,İstanbul (I),Kadın,NA,NA,NA
+SERKAN BAYRAM,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+ÜMMÜGÜLŞEN ÖZTÜRK,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+AZMI EKINCI,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+NURETTIN ALAN,AK Parti,İstanbul (I),Erkek,NA,NA,NA
+OĞUZ KAAN SALICI,CHP,İstanbul (I),Erkek,NA,NA,NA
+GAMZE AKKUŞ İLGEZDI,CHP,İstanbul (I),Kadın,NA,NA,NA
+FETHI AÇIKEL,CHP,İstanbul (I),Erkek,NA,NA,NA
+GÖKHAN GÜNAYDIN,CHP,İstanbul (I),Kadın,NA,NA,NA
+BIROL AYDIN,CHP,İstanbul (I),Erkek,NA,NA,NA
+AHMET ERSAGUN YÜCEL,CHP,İstanbul (I),Erkek,NA,NA,NA
+ELIF ESEN,CHP,İstanbul (I),Erkek,NA,NA,NA
+HASAN KARAL,CHP,İstanbul (I),Erkek,NA,NA,NA
+CEMAL ENGINYURT,CHP,İstanbul (I),Erkek,NA,NA,NA
+SELIM TEMURCI,CHP,İstanbul (I),Erkek,NA,NA,NA
+ALI GÖKÇEK,CHP,İstanbul (I),Erkek,NA,NA,NA
+SUAT ÖZÇAĞDAŞ,CHP,İstanbul (I),Erkek,NA,NA,NA
+NIMET ÖZDEMIR,İYİ Parti,İstanbul (I),Erkek,NA,NA,NA
+BURAK AKBURAK,İYİ Parti,İstanbul (I),Erkek,NA,NA,NA
+MUSTAFA CIHAN PAÇACI,İYİ Parti,İstanbul (I),Kadın,NA,NA,NA
+EDIP SEMIH YALÇIN,MHP,İstanbul (I),Erkek,NA,NA,NA
+İZZET ULVI YÖNTER,MHP,İstanbul (I),Erkek,NA,NA,NA
+SIRRI SÜREYYA ÖNDER,DEM Parti,İstanbul (I),Erkek,NA,NA,NA
+KEZIBAN KONUKCU KOK,DEM Parti,İstanbul (I),Erkek,NA,NA,NA
+SALIHA SERA KADIGIL,TİP,İstanbul (I),Kadın,NA,NA,NA
+SUAT PAMUKÇU,Yeniden Refah,İstanbul (I),Erkek,NA,NA,NA
+SÜLEYMAN SOYLU,AK Parti,İstanbul (Ii),Erkek,NA,NA,NA
+HALIT YEREBAKAN,AK Parti,İstanbul (Ii),Erkek,NA,NA,NA
+RABIA İLHAN,AK Parti,İstanbul (Ii),Kadın,NA,NA,NA
+ÖNDER AKSAKAL,AK Parti,İstanbul (Ii),Erkek,NA,NA,NA
+MUSTAFA DEMIR,AK Parti,İstanbul (Ii),Kadın,NA,NA,NA
+İSMAIL EMRAH KARAYEL,AK Parti,İstanbul (Ii),Erkek,NA,NA,NA
+ZAFER SIRAKAYA,AK Parti,İstanbul (Ii),Erkek,NA,NA,NA
+BÜŞRA PAKER,AK Parti,İstanbul (Ii),Kadın,NA,NA,NA
+SEVAN SIVACIOĞLU,AK Parti,İstanbul (Ii),Erkek,NA,NA,NA
+DERYA AYAYDIN,AK Parti,İstanbul (Ii),Kadın,NA,NA,NA
+ADEM YILDIRIM,AK Parti,İstanbul (Ii),Erkek,NA,NA,NA
+SENA NUR ÇELIK,AK Parti,İstanbul (Ii),Kadın,NA,NA,NA
+NAMIK TAN,CHP,İstanbul (Ii),Erkek,NA,NA,NA
+YUNUS EMRE,CHP,İstanbul (Ii),Erkek,NA,NA,NA
+GÖKAN ZEYBEK,CHP,İstanbul (Ii),Erkek,NA,NA,NA
+KADRI ENIS BERBEROĞLU,CHP,İstanbul (Ii),Erkek,NA,NA,NA
+YÜKSEL MANSUR KILINÇ,CHP,İstanbul (Ii),Erkek,NA,NA,NA
+MUSTAFA KAYA,CHP,İstanbul (Ii),Kadın,NA,NA,NA
+İSA MESIH ŞAHIN,CHP,İstanbul (Ii),Kadın,NA,NA,NA
+EVRIM RIZVANOĞLU,CHP,İstanbul (Ii),Erkek,NA,NA,NA
+MEHMET SATUK BUĞRA KAVUNCU,İYİ Parti,İstanbul (Ii),Erkek,NA,NA,NA
+MEHMET SALIM ENSARIOĞLU,İYİ Parti,İstanbul (Ii),Erkek,NA,NA,NA
+CENGIZ ÇIÇEK,DEM Parti,İstanbul (Ii),Erkek,NA,NA,NA
+ÖZGÜL SAKI,DEM Parti,İstanbul (Ii),Kadın,NA,NA,NA
+CELAL ADAN,MHP,İstanbul (Ii),Erkek,NA,NA,NA
+AHMET ŞIK,TİP,İstanbul (Ii),Erkek,NA,NA,NA
+MUHAMMED ALI FATIH ERBAKAN,Yeniden Refah,İstanbul (Ii),Erkek,NA,NA,NA
+NUMAN KURTULMUŞ,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+ÖZLEM ZENGIN,AK Parti,İstanbul (Iii),Kadın,NA,NA,NA
+CÜNEYT YÜKSEL,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+ZEKERIYA YAPICIOĞLU,AK Parti,İstanbul (Iii),Kadın,NA,NA,NA
+HALIS DALKILIÇ,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+RÜMEYSA KADAK,AK Parti,İstanbul (Iii),Kadın,NA,NA,NA
+OĞUZ ÜÇÜNCÜ,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+BAYRAM ŞENOCAK,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+ŞAMIL AYRIM,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+SEDA GÖREN BÖLÜK,AK Parti,İstanbul (Iii),Kadın,NA,NA,NA
+NILHAN AYAN,AK Parti,İstanbul (Iii),Kadın,NA,NA,NA
+YILDIZ KONAL SÜSLÜ,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+ŞENGÜL KARSLI,AK Parti,İstanbul (Iii),Kadın,NA,NA,NA
+YÜCEL ARZEN HACIOĞULLARI,AK Parti,İstanbul (Iii),Erkek,NA,NA,NA
+ENGIN ALTAY,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+ERDOĞAN TOPRAK,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+TÜRKAN ELÇI,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+İLHAN KESICI,CHP,İstanbul (Iii),Kadın,NA,NA,NA
+ZEYNEL EMRE,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+MUSTAFA YENEROĞLU,CHP,İstanbul (Iii),Kadın,NA,NA,NA
+MEDENI YILMAZ,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+BÜLENT KAYA,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+DOĞAN DEMIR,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+ÖZGÜR KARABAT,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+TURAN TAŞKIN ÖZER,CHP,İstanbul (Iii),Erkek,NA,NA,NA
+ÇIĞDEM KILIÇGÜN UÇAR,DEM Parti,İstanbul (Iii),Erkek,NA,NA,NA
+İSKENDER BAYHAN,DEM Parti,İstanbul (Iii),Erkek,NA,NA,NA
+ÇIÇEK OTLU,DEM Parti,İstanbul (Iii),Erkek,NA,NA,NA
+CELAL FIRAT,DEM Parti,İstanbul (Iii),Erkek,NA,NA,NA
+ERSIN BEYAZ,İYİ Parti,İstanbul (Iii),Erkek,NA,NA,NA
+SEYITHAN İZSIZ,İYİ Parti,İstanbul (Iii),Kadın,NA,NA,NA
+AYŞE SIBEL YANIKÖMEROĞLU,İYİ Parti,İstanbul (Iii),Kadın,NA,NA,NA
+FETI YILDIZ,MHP,İstanbul (Iii),Erkek,NA,NA,NA
+İSMAIL FARUK AKSU,MHP,İstanbul (Iii),Erkek,NA,NA,NA
+ERKAN BAŞ,TİP,İstanbul (Iii),Erkek,NA,NA,NA
+DOĞAN BEKIN,Yeniden Refah,İstanbul (Iii),Erkek,NA,NA,NA
+YÜKSEL TAŞKIN,CHP,İzmir (I),Erkek,NA,NA,NA
+AHMET TUNCAY ÖZKAN,CHP,İzmir (I),Erkek,NA,NA,NA
+SEVDA ERDAN KILIÇ,CHP,İzmir (I),Kadın,NA,NA,NA
+MURAT BAKAN,CHP,İzmir (I),Erkek,NA,NA,NA
+EDNAN ARSLAN,CHP,İzmir (I),Erkek,NA,NA,NA
+SEDA KAYA ÖSEN,CHP,İzmir (I),Kadın,NA,NA,NA
+HAYDAR ALTINTAŞ,CHP,İzmir (I),Erkek,NA,NA,NA
+MEHMET KASAPOĞLU,AK Parti,İzmir (I),Erkek,NA,NA,NA
+MAHMUT ATILLA KAYA,AK Parti,İzmir (I),Erkek,NA,NA,NA
+ŞEBNEM BURSALI,AK Parti,İzmir (I),Erkek,NA,NA,NA
+MEHMET ALI ÇELEBI,AK Parti,İzmir (I),Erkek,NA,NA,NA
+MÜSAVAT DERVIŞOĞLU,İYİ Parti,İzmir (I),Erkek,NA,NA,NA
+ÜMIT ÖZLALE,İYİ Parti,İzmir (I),Erkek,NA,NA,NA
+BURCUGÜL ÇUBUK,DEM Parti,İzmir (I),Kadın,NA,NA,NA
+GÖKÇE GÖKÇEN,CHP,İzmir (Ii),Kadın,NA,NA,NA
+RIFAT TURUNTAY NALBANTOĞLU,CHP,İzmir (Ii),Erkek,NA,NA,NA
+RAHMI AŞKIN TÜRELI,CHP,İzmir (Ii),Erkek,NA,NA,NA
+MAHIR POLAT,CHP,İzmir (Ii),Erkek,NA,NA,NA
+SALIH UZUN,CHP,İzmir (Ii),Erkek,NA,NA,NA
+DENIZ YÜCEL,CHP,İzmir (Ii),Erkek,NA,NA,NA
+MUSTAFA BILICI,CHP,İzmir (Ii),Kadın,NA,NA,NA
+EYYÜP KADIR İNAN,AK Parti,İzmir (Ii),Erkek,NA,NA,NA
+FEHMI ALPAY ÖZALAN,AK Parti,İzmir (Ii),Erkek,NA,NA,NA
+CEYDA BÖLÜNMEZ ÇANKIRI,AK Parti,İzmir (Ii),Kadın,NA,NA,NA
+YAŞAR KIRKPINAR,AK Parti,İzmir (Ii),Erkek,NA,NA,NA
+TAMER OSMANAĞAOĞLU,MHP,İzmir (Ii),Erkek,NA,NA,NA
+HÜSMEN KIRKPINAR,İYİ Parti,İzmir (Ii),Erkek,NA,NA,NA
+İBRAHIM AKIN,DEM Parti,İzmir (Ii),Erkek,NA,NA,NA
+VAHIT KIRIŞÇI,AK Parti,Kahramanmaraş,Erkek,NA,NA,NA
+ÖMER ORUÇ BILAL DEBGICI,AK Parti,Kahramanmaraş,Erkek,NA,NA,NA
+MEVLÜT KURT,AK Parti,Kahramanmaraş,Erkek,NA,NA,NA
+TUBA KÖKSAL,AK Parti,Kahramanmaraş,Kadın,NA,NA,NA
+MEHMET ŞAHIN,AK Parti,Kahramanmaraş,Erkek,NA,NA,NA
+ALI ÖZTUNÇ,CHP,Kahramanmaraş,Erkek,NA,NA,NA
+İRFAN KARATUTLU,CHP,Kahramanmaraş,Erkek,NA,NA,NA
+ZUHAL KARAKOÇ DORA,MHP,Kahramanmaraş,Erkek,NA,NA,NA
+CEM ŞAHIN,AK Parti,Karabük,Erkek,NA,NA,NA
+DURMUŞ ALI KESKINKILIÇ,AK Parti,Karabük,Kadın,NA,NA,NA
+CEVDET AKAY,CHP,Karabük,Erkek,NA,NA,NA
+SELMAN OĞUZHAN ESER,AK Parti,Karaman,Erkek,NA,NA,NA
+OSMAN SAĞLAM,AK Parti,Karaman,Erkek,NA,NA,NA
+İSMAIL ATAKAN ÜNVER,CHP,Karaman,Erkek,NA,NA,NA
+ADEM ÇALKIN,AK Parti,Kars,Erkek,NA,NA,NA
+İNAN AKGÜN ALP,CHP,Kars,Erkek,NA,NA,NA
+GÜLÜSTAN KILIÇ KOÇYIĞIT,DEM Parti,Kars,Erkek,NA,NA,NA
+HALIL ULUAY,AK Parti,Kastamonu,Erkek,NA,NA,NA
+FATMA SERAP EKMEKCI,AK Parti,Kastamonu,Kadın,NA,NA,NA
+HASAN BALTACI,CHP,Kastamonu,Erkek,NA,NA,NA
+HULUSI AKAR,AK Parti,Kayseri,Erkek,NA,NA,NA
+AYŞE BÖHÜRLER,AK Parti,Kayseri,Kadın,NA,NA,NA
+ŞABAN ÇOPUROĞLU,AK Parti,Kayseri,Erkek,NA,NA,NA
+MURAT CAHID CINGI,AK Parti,Kayseri,Erkek,NA,NA,NA
+SAYIN BAYAR ÖZSOY,AK Parti,Kayseri,Erkek,NA,NA,NA
+AŞKIN GENÇ,CHP,Kayseri,Erkek,NA,NA,NA
+MAHMUT ARIKAN,CHP,Kayseri,Erkek,NA,NA,NA
+İSMAIL ÖZDEMIR,MHP,Kayseri,Erkek,NA,NA,NA
+MUSTAFA BAKI ERSOY,MHP,Kayseri,Kadın,NA,NA,NA
+DURSUN ATAŞ,İYİ Parti,Kayseri,Erkek,NA,NA,NA
+MUSTAFA KAPLAN,AK Parti,Kırıkkale,Kadın,NA,NA,NA
+AHMET ÖNAL,CHP,Kırıkkale,Erkek,NA,NA,NA
+HALIL ÖZTÜRK,MHP,Kırıkkale,Erkek,NA,NA,NA
+VECDI GÜNDOĞDU,CHP,Kırklareli,Erkek,NA,NA,NA
+FAHRI ÖZKAN,CHP,Kırklareli,Erkek,NA,NA,NA
+AHMET GÖKHAN SARIÇAM,AK Parti,Kırklareli,Erkek,NA,NA,NA
+NECMETTIN ERKAN,AK Parti,Kırşehir,Erkek,NA,NA,NA
+METIN İLHAN,CHP,Kırşehir,Erkek,NA,NA,NA
+AHMET SALIH DAL,AK Parti,Kilis,Erkek,NA,NA,NA
+MUSTAFA DEMIR,MHP,Kilis,Kadın,NA,NA,NA
+SADETTIN HÜLAGÜ,AK Parti,Kocaeli,Erkek,NA,NA,NA
+RADIYE SEZER KATIRCIOĞLU,AK Parti,Kocaeli,Kadın,NA,NA,NA
+VEYSAL TIPIOĞLU,AK Parti,Kocaeli,Erkek,NA,NA,NA
+MEHMET AKIF YILMAZ,AK Parti,Kocaeli,Erkek,NA,NA,NA
+CEMIL YAMAN,AK Parti,Kocaeli,Erkek,NA,NA,NA
+SAMI ÇAKIR,AK Parti,Kocaeli,Erkek,NA,NA,NA
+MÜHIP KANKO,CHP,Kocaeli,Erkek,NA,NA,NA
+HARUN ÖZGÜR YILDIZLI,CHP,Kocaeli,Erkek,NA,NA,NA
+HASAN BITMEZ,CHP,Kocaeli,Erkek,NA,NA,NA
+NAIL ÇILER,CHP,Kocaeli,Erkek,NA,NA,NA
+SAFFET SANCAKLI,MHP,Kocaeli,Erkek,NA,NA,NA
+LÜTFÜ TÜRKKAN,İYİ Parti,Kocaeli,Erkek,NA,NA,NA
+ÖMER FARUK GERGERLIOĞLU,DEM Parti,Kocaeli,Erkek,NA,NA,NA
+MEHMET AŞILA,Yeniden Refah,Kocaeli,Erkek,NA,NA,NA
+TAHIR AKYÜREK,AK Parti,Konya,Erkek,NA,NA,NA
+ORHAN ERDEM,AK Parti,Konya,Kadın,NA,NA,NA
+SELMAN ÖZBOYACI,AK Parti,Konya,Erkek,NA,NA,NA
+MERYEM GÖKA,AK Parti,Konya,Erkek,NA,NA,NA
+ABDULLAH AĞRALI,AK Parti,Konya,Erkek,NA,NA,NA
+MEHMET BAYKAN,AK Parti,Konya,Erkek,NA,NA,NA
+ZIYA ALTUNYILDIZ,AK Parti,Konya,Kadın,NA,NA,NA
+LATIF SELVI,AK Parti,Konya,Erkek,NA,NA,NA
+MUSTAFA HAKAN ÖZER,AK Parti,Konya,Kadın,NA,NA,NA
+BARIŞ BEKTAŞ,CHP,Konya,Kadın,NA,NA,NA
+HASAN EKICI,CHP,Konya,Erkek,NA,NA,NA
+MUSTAFA KALAYCI,MHP,Konya,Kadın,NA,NA,NA
+KONUR ALP KOÇAK,MHP,Konya,Kadın,NA,NA,NA
+ÜNAL KARAMAN,İYİ Parti,Konya,Erkek,NA,NA,NA
+ALI YÜKSEL,Yeniden Refah,Konya,Erkek,NA,NA,NA
+ADIL BIÇER,AK Parti,Kütahya,Erkek,NA,NA,NA
+İSMAIL ÇAĞLAR BAYIRCI,AK Parti,Kütahya,Erkek,NA,NA,NA
+MEHMET DEMIR,AK Parti,Kütahya,Erkek,NA,NA,NA
+ALI FAZIL KASAP,CHP,Kütahya,Erkek,NA,NA,NA
+AHMET ERBAŞ,MHP,Kütahya,Erkek,NA,NA,NA
+BÜLENT TÜFENKCI,AK Parti,Malatya,Erkek,NA,NA,NA
+İHSAN KOCA,AK Parti,Malatya,Erkek,NA,NA,NA
+İNANÇ SIRAÇ KARA ÖLMEZTOPRAK,AK Parti,Malatya,Erkek,NA,NA,NA
+ABDURRAHMAN BABACAN,AK Parti,Malatya,Erkek,NA,NA,NA
+VELI AĞBABA,CHP,Malatya,Erkek,NA,NA,NA
+MEHMET CELAL FENDOĞLU,MHP,Malatya,Erkek,NA,NA,NA
+BAHADIR YENIŞEHIRLIOĞLU,AK Parti,Manisa,Erkek,NA,NA,NA
+MURAT BAYBATUR,AK Parti,Manisa,Erkek,NA,NA,NA
+TAMER AKKAL,AK Parti,Manisa,Erkek,NA,NA,NA
+AHMET MÜCAHIT ARINÇ,AK Parti,Manisa,Erkek,NA,NA,NA
+ÖZGÜR ÖZEL,CHP,Manisa,Erkek,NA,NA,NA
+AHMET VEHBI BAKIRLIOĞLU,CHP,Manisa,Erkek,NA,NA,NA
+BEKIR BAŞEVIRGEN,CHP,Manisa,Erkek,NA,NA,NA
+SELMA ALIYE KAVAF,CHP,Manisa,Kadın,NA,NA,NA
+ERKAN AKÇAY,MHP,Manisa,Erkek,NA,NA,NA
+ŞENOL SUNAT,İYİ Parti,Manisa,Erkek,NA,NA,NA
+SALIHE AYDENIZ,DEM Parti,Mardin,Kadın,NA,NA,NA
+KAMURAN TANHAN,DEM Parti,Mardin,Erkek,NA,NA,NA
+BERITAN GÜNEŞ ALTIN,DEM Parti,Mardin,Erkek,NA,NA,NA
+GEORGE ASLAN,DEM Parti,Mardin,Kadın,NA,NA,NA
+FARUK KILINÇ,AK Parti,Mardin,Erkek,NA,NA,NA
+MUHAMMED ADAK,AK Parti,Mardin,Erkek,NA,NA,NA
+ALI MAHIR BAŞARIR,CHP,Mersin,Erkek,NA,NA,NA
+GÜLCAN KIŞ,CHP,Mersin,Kadın,NA,NA,NA
+MEHMET EMIN EKMEN,CHP,Mersin,Erkek,NA,NA,NA
+TALAT DINÇER,CHP,Mersin,Erkek,NA,NA,NA
+HASAN UFUK ÇAKIR,CHP,Mersin,Erkek,NA,NA,NA
+NUREDDIN NEBATI,AK Parti,Mersin,Erkek,NA,NA,NA
+ALI KIRATLI,AK Parti,Mersin,Erkek,NA,NA,NA
+HAVVA SIBEL SÖYLEMEZ,AK Parti,Mersin,Kadın,NA,NA,NA
+FARUK DINÇ,AK Parti,Mersin,Erkek,NA,NA,NA
+LEVENT UYSAL,MHP,Mersin,Erkek,NA,NA,NA
+BURHANETTIN KOCAMAZ,İYİ Parti,Mersin,Erkek,NA,NA,NA
+ALI BOZAN,DEM Parti,Mersin,Erkek,NA,NA,NA
+PERIHAN KOCA,DEM Parti,Mersin,Kadın,NA,NA,NA
+CUMHUR UZUN,CHP,Muğla,Erkek,NA,NA,NA
+GIZEM ÖZCAN,CHP,Muğla,Erkek,NA,NA,NA
+SÜREYYA ÖNEŞ DERICI,CHP,Muğla,Kadın,NA,NA,NA
+SELÇUK ÖZDAĞ,CHP,Muğla,Erkek,NA,NA,NA
+KADEM METE,AK Parti,Muğla,Erkek,NA,NA,NA
+YAKUP OTGÖZ,AK Parti,Muğla,Erkek,NA,NA,NA
+METIN ERGÜN,İYİ Parti,Muğla,Erkek,NA,NA,NA
+SEZAI TEMELLI,DEM Parti,Muş,Erkek,NA,NA,NA
+SÜMEYYE BOZ,DEM Parti,Muş,Kadın,NA,NA,NA
+MEHMET EMIN ŞIMŞEK,AK Parti,Muş,Erkek,NA,NA,NA
+SÜLEYMAN ÖZGÜN,AK Parti,Nevşehir,Erkek,NA,NA,NA
+EMRE ÇALIŞKAN,AK Parti,Nevşehir,Kadın,NA,NA,NA
+FILIZ KILIÇ,MHP,Nevşehir,Erkek,NA,NA,NA
+CEVAHIR UZKURT,AK Parti,Niğde,Erkek,NA,NA,NA
+ÖMER FETHI GÜRER,CHP,Niğde,Erkek,NA,NA,NA
+CUMALI İNCE,MHP,Niğde,Erkek,NA,NA,NA
+MAHMUT ÖZER,AK Parti,Ordu,Erkek,NA,NA,NA
+İBRAHIM UFUK KAYNAK,AK Parti,Ordu,Erkek,NA,NA,NA
+MUSTAFA HAMARAT,AK Parti,Ordu,Kadın,NA,NA,NA
+SEYIT TORUN,CHP,Ordu,Erkek,NA,NA,NA
+MUSTAFA ADIGÜZEL,CHP,Ordu,Kadın,NA,NA,NA
+NACI ŞANLITÜRK,MHP,Ordu,Erkek,NA,NA,NA
+DERYA YANIK,AK Parti,Osmaniye,Kadın,NA,NA,NA
+SEYDI GÜLSOY,AK Parti,Osmaniye,Erkek,NA,NA,NA
+ASU KAYA,CHP,Osmaniye,Erkek,NA,NA,NA
+DEVLET BAHÇELI,MHP,Osmaniye,Erkek,NA,NA,NA
+MUHAMMED AVCI,AK Parti,Rize,Erkek,NA,NA,NA
+HARUN MERTOĞLU,AK Parti,Rize,Erkek,NA,NA,NA
+TAHSIN OCAKLI,CHP,Rize,Erkek,NA,NA,NA
+LÜTFI BAYRAKTAR,AK Parti,Sakarya,Erkek,NA,NA,NA
+ÇIĞDEM ERDOĞAN ATABEK,AK Parti,Sakarya,Erkek,NA,NA,NA
+ALI İNCI,AK Parti,Sakarya,Erkek,NA,NA,NA
+ERTUĞRUL KOCACIK,AK Parti,Sakarya,Erkek,NA,NA,NA
+MURAT KAYA,AK Parti,Sakarya,Erkek,NA,NA,NA
+AYÇA TAŞKENT,CHP,Sakarya,Kadın,NA,NA,NA
+MUHAMMET LEVENT BÜLBÜL,MHP,Sakarya,Erkek,NA,NA,NA
+ÜMIT DIKBAYIR,İYİ Parti,Sakarya,Erkek,NA,NA,NA
+MEHMET MUŞ,AK Parti,Samsun,Erkek,NA,NA,NA
+ÇIĞDEM KARAASLAN,AK Parti,Samsun,Erkek,NA,NA,NA
+YUSUF ZIYA YILMAZ,AK Parti,Samsun,Erkek,NA,NA,NA
+ORHAN KIRCALI,AK Parti,Samsun,Kadın,NA,NA,NA
+ERSAN AKSU,AK Parti,Samsun,Erkek,NA,NA,NA
+MURAT ÇAN,CHP,Samsun,Erkek,NA,NA,NA
+MEHMET KARAMAN,CHP,Samsun,Erkek,NA,NA,NA
+İLYAS TOPSAKAL,MHP,Samsun,Erkek,NA,NA,NA
+ERHAN USTA,İYİ Parti,Samsun,Kadın,NA,NA,NA
+TUNCER BAKIRHAN,DEM Parti,Siirt,Erkek,NA,NA,NA
+SABAHAT ERDOĞAN SARITAŞ,DEM Parti,Siirt,Erkek,NA,NA,NA
+MERVAN GÜL,AK Parti,Siirt,Erkek,NA,NA,NA
+NAZIM MAVIŞ,AK Parti,Sinop,Erkek,NA,NA,NA
+BARIŞ KARADENIZ,CHP,Sinop,Kadın,NA,NA,NA
+ABDULLAH GÜLER,AK Parti,Sivas,Erkek,NA,NA,NA
+HAKAN AKSU,AK Parti,Sivas,Erkek,NA,NA,NA
+RUKIYE TOY,AK Parti,Sivas,Kadın,NA,NA,NA
+ULAŞ KARASU,CHP,Sivas,Kadın,NA,NA,NA
+AHMET ÖZYÜREK,MHP,Sivas,Erkek,NA,NA,NA
+BEKIR BOZDAĞ,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+ABDULKADIR EMIN ÖNEN,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+ABDÜRRAHIM DUSAK,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+MEHMET ALI CEVHERI,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+CEVAHIR ASUMAN YAZMACI,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+İBRAHIM EYYÜPOĞLU,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+HIKMET BAŞAK,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+MEHMET FARUK PINARBAŞI,AK Parti,Şanlıurfa,Erkek,NA,NA,NA
+MITHAT SANCAR,DEM Parti,Şanlıurfa,Erkek,NA,NA,NA
+ÖMER ÖCALAN,DEM Parti,Şanlıurfa,Erkek,NA,NA,NA
+DILAN KUNT AYAN,DEM Parti,Şanlıurfa,Erkek,NA,NA,NA
+FERIT ŞENYAŞAR,DEM Parti,Şanlıurfa,Erkek,NA,NA,NA
+MAHMUT TANAL,CHP,Şanlıurfa,Erkek,NA,NA,NA
+İBRAHIM ÖZYAVUZ,MHP,Şanlıurfa,Erkek,NA,NA,NA
+NEVROZ UYSAL ASLAN,DEM Parti,Şırnak,Erkek,NA,NA,NA
+MEHMET ZEKI İRMEZ,DEM Parti,Şırnak,Erkek,NA,NA,NA
+AYŞEGÜL DOĞAN DAĞLI,DEM Parti,Şırnak,Kadın,NA,NA,NA
+ARSLAN TATAR,AK Parti,Şırnak,Erkek,NA,NA,NA
+FAIK ÖZTRAK,CHP,Tekirdağ,Erkek,NA,NA,NA
+İLHAMI ÖZCAN AYGUN,CHP,Tekirdağ,Erkek,NA,NA,NA
+CEM AVŞAR,CHP,Tekirdağ,Erkek,NA,NA,NA
+NURTEN YONTAR,CHP,Tekirdağ,Erkek,NA,NA,NA
+MESTAN ÖZCAN,AK Parti,Tekirdağ,Erkek,NA,NA,NA
+GÖKHAN DIKTAŞ,AK Parti,Tekirdağ,Kadın,NA,NA,NA
+ÇIĞDEM KONCAGÜL,AK Parti,Tekirdağ,Erkek,NA,NA,NA
+SELCAN HAMŞIOĞLU,İYİ Parti,Tekirdağ,Kadın,NA,NA,NA
+YUSUF BEYAZIT,AK Parti,Tokat,Erkek,NA,NA,NA
+MUSTAFA ARSLAN,AK Parti,Tokat,Kadın,NA,NA,NA
+CÜNEYT ALDEMIR,AK Parti,Tokat,Erkek,NA,NA,NA
+KADIM DURMAZ,CHP,Tokat,Erkek,NA,NA,NA
+YÜCEL BULUT,MHP,Tokat,Erkek,NA,NA,NA
+ADIL KARAISMAILOĞLU,AK Parti,Trabzon,Erkek,NA,NA,NA
+MUSTAFA ŞEN,AK Parti,Trabzon,Kadın,NA,NA,NA
+YILMAZ BÜYÜKAYDIN,AK Parti,Trabzon,Erkek,NA,NA,NA
+VEHBI KOÇ,AK Parti,Trabzon,Erkek,NA,NA,NA
+SIBEL SUIÇMEZ,CHP,Trabzon,Erkek,NA,NA,NA
+YAVUZ AYDIN,İYİ Parti,Trabzon,Erkek,NA,NA,NA
+AYTEN KORDU,DEM Parti,Tunceli,Erkek,NA,NA,NA
+İSMAIL GÜNEŞ,AK Parti,Uşak,Erkek,NA,NA,NA
+FAHRETTIN TUĞRUL,AK Parti,Uşak,Erkek,NA,NA,NA
+ALI KARAOBA,CHP,Uşak,Erkek,NA,NA,NA
+PERVIN BULDAN,DEM Parti,Van,Erkek,NA,NA,NA
+ZÜLKÜF UÇAR,DEM Parti,Van,Erkek,NA,NA,NA
+GÜLCAN KAÇMAZ SAYYIĞIT,DEM Parti,Van,Kadın,NA,NA,NA
+SINAN ÇIFTYÜREK,DEM Parti,Van,Erkek,NA,NA,NA
+GÜLDEREN VARLI,DEM Parti,Van,Erkek,NA,NA,NA
+MAHMUT DINDAR,DEM Parti,Van,Erkek,NA,NA,NA
+BURHAN KAYATÜRK,AK Parti,Van,Kadın,NA,NA,NA
+KAYHAN TÜRKMENOĞLU,AK Parti,Van,Kadın,NA,NA,NA
+AHMET BÜYÜKGÜMÜŞ,AK Parti,Yalova,Erkek,NA,NA,NA
+MELIHA AKYOL,AK Parti,Yalova,Kadın,NA,NA,NA
+TAHSIN BECAN,CHP,Yalova,Erkek,NA,NA,NA
+ABDULKADIR AKGÜL,AK Parti,Yozgat,Erkek,NA,NA,NA
+SÜLEYMAN ŞAHAN,AK Parti,Yozgat,Erkek,NA,NA,NA
+İBRAHIM ETHEM SEDEF,MHP,Yozgat,Erkek,NA,NA,NA
+LÜTFULLAH KAYALAR,İYİ Parti,Yozgat,Erkek,NA,NA,NA
+MUAMMER AVCI,AK Parti,Zonguldak,Erkek,NA,NA,NA
+SAFFET BOZKURT,AK Parti,Zonguldak,Erkek,NA,NA,NA
+AHMET ÇOLAKOĞLU,AK Parti,Zonguldak,Erkek,NA,NA,NA
+DENIZ YAVUZYILMAZ,CHP,Zonguldak,Erkek,NA,NA,NA
+EYLEM ERTUĞ ERTUĞRUL,CHP,Zonguldak,Kadın,NA,NA,NA

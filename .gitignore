@@ -1,0 +1,22 @@
+# ── Large raw scraping data (exceeds GitHub 100MB limit, not needed for dashboard) ──
+ZEYNEP/pdf_arsivi/
+ZEYNEP/html_cache/
+ZEYNEP/metin_arsivi/
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# ── Streamlit ──
+streamlit.log
+.streamlit/secrets.toml
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini

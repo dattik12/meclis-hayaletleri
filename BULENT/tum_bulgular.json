@@ -1,0 +1,969 @@
+{
+  "en_hayalet_20": [
+    {
+      "vekil_adi": "DENIZ YAVUZYILMAZ",
+      "parti": "CHP",
+      "sehir": "Zonguldak",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "ÖMER ÇELIK",
+      "parti": "AK Parti",
+      "sehir": "Adana",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "AHMET ZENBILCI",
+      "parti": "AK Parti",
+      "sehir": "Adana",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "FAHRETTIN TUĞRUL",
+      "parti": "AK Parti",
+      "sehir": "Uşak",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "İSMAIL GÜNEŞ",
+      "parti": "AK Parti",
+      "sehir": "Uşak",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "SIBEL SUIÇMEZ",
+      "parti": "CHP",
+      "sehir": "Trabzon",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "VEHBI KOÇ",
+      "parti": "AK Parti",
+      "sehir": "Trabzon",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "YILMAZ BÜYÜKAYDIN",
+      "parti": "AK Parti",
+      "sehir": "Trabzon",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "MUSTAFA ŞEN",
+      "parti": "AK Parti",
+      "sehir": "Trabzon",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "ADIL KARAISMAILOĞLU",
+      "parti": "AK Parti",
+      "sehir": "Trabzon",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "KADIM DURMAZ",
+      "parti": "CHP",
+      "sehir": "Tokat",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "CÜNEYT ALDEMIR",
+      "parti": "AK Parti",
+      "sehir": "Tokat",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "ÇIĞDEM KONCAGÜL",
+      "parti": "AK Parti",
+      "sehir": "Tekirdağ",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "HALUK İPEK",
+      "parti": "AK Parti",
+      "sehir": "Amasya",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "HÜSEYIN ALTINSOY",
+      "parti": "AK Parti",
+      "sehir": "Aksaray",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "CENGIZ AYDOĞDU",
+      "parti": "AK Parti",
+      "sehir": "Aksaray",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "RUKEN KILERCI",
+      "parti": "AK Parti",
+      "sehir": "Ağrı",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "NEJLA DEMIR",
+      "parti": "DEM Parti",
+      "sehir": "Ağrı",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "SIRRI SAKIK",
+      "parti": "DEM Parti",
+      "sehir": "Ağrı",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    },
+    {
+      "vekil_adi": "İBRAHIM YURDUNUSEVEN",
+      "parti": "AK Parti",
+      "sehir": "Afyonkarahisar",
+      "hayalet_skoru": 100.0,
+      "kelime_basi_maliyet": 2740000.0,
+      "konusma_sayisi": 0,
+      "toplam_kelime": 0
+    }
+  ],
+  "en_aktif_20": [
+    {
+      "vekil_adi": "GÖKHAN GÜNAYDIN",
+      "parti": "CHP",
+      "sehir": "İstanbul (I)",
+      "hayalet_skoru": 0.04,
+      "kelime_basi_maliyet": 34.22,
+      "konusma_sayisi": 2692,
+      "toplam_kelime": 80061
+    },
+    {
+      "vekil_adi": "BÜLENT KAYA",
+      "parti": "CHP",
+      "sehir": "İstanbul (Iii)",
+      "hayalet_skoru": 0.07,
+      "kelime_basi_maliyet": 48.21,
+      "konusma_sayisi": 1356,
+      "toplam_kelime": 56830
+    },
+    {
+      "vekil_adi": "MAHMUT TANAL",
+      "parti": "CHP",
+      "sehir": "Şanlıurfa",
+      "hayalet_skoru": 0.1,
+      "kelime_basi_maliyet": 119.48,
+      "konusma_sayisi": 1031,
+      "toplam_kelime": 22932
+    },
+    {
+      "vekil_adi": "TURHAN ÇÖMEZ",
+      "parti": "İYİ Parti",
+      "sehir": "Balıkesir",
+      "hayalet_skoru": 0.1,
+      "kelime_basi_maliyet": 63.53,
+      "konusma_sayisi": 1007,
+      "toplam_kelime": 43127
+    },
+    {
+      "vekil_adi": "YÜKSEL SELÇUK TÜRKOĞLU",
+      "parti": "İYİ Parti",
+      "sehir": "Bursa (I)",
+      "hayalet_skoru": 0.11,
+      "kelime_basi_maliyet": 85.39,
+      "konusma_sayisi": 877,
+      "toplam_kelime": 32089
+    },
+    {
+      "vekil_adi": "MERAL DANIŞ BEŞTAŞ",
+      "parti": "DEM Parti",
+      "sehir": "Erzurum",
+      "hayalet_skoru": 0.12,
+      "kelime_basi_maliyet": 112.25,
+      "konusma_sayisi": 844,
+      "toplam_kelime": 24410
+    },
+    {
+      "vekil_adi": "SELÇUK ÖZDAĞ",
+      "parti": "CHP",
+      "sehir": "Muğla",
+      "hayalet_skoru": 0.14,
+      "kelime_basi_maliyet": 72.72,
+      "konusma_sayisi": 710,
+      "toplam_kelime": 37677
+    },
+    {
+      "vekil_adi": "BURCUGÜL ÇUBUK",
+      "parti": "DEM Parti",
+      "sehir": "İzmir (I)",
+      "hayalet_skoru": 0.15,
+      "kelime_basi_maliyet": 126.37,
+      "konusma_sayisi": 671,
+      "toplam_kelime": 21682
+    },
+    {
+      "vekil_adi": "MEHMET TAHTASIZ",
+      "parti": "CHP",
+      "sehir": "Çorum",
+      "hayalet_skoru": 0.15,
+      "kelime_basi_maliyet": 103.21,
+      "konusma_sayisi": 672,
+      "toplam_kelime": 26547
+    },
+    {
+      "vekil_adi": "OSMAN GÖKÇEK",
+      "parti": "AK Parti",
+      "sehir": "Ankara (Ii)",
+      "hayalet_skoru": 0.18,
+      "kelime_basi_maliyet": 232.6,
+      "konusma_sayisi": 552,
+      "toplam_kelime": 11780
+    },
+    {
+      "vekil_adi": "NEVROZ UYSAL ASLAN",
+      "parti": "DEM Parti",
+      "sehir": "Şırnak",
+      "hayalet_skoru": 0.18,
+      "kelime_basi_maliyet": 166.5,
+      "konusma_sayisi": 556,
+      "toplam_kelime": 16456
+    },
+    {
+      "vekil_adi": "ADEM YILDIRIM",
+      "parti": "AK Parti",
+      "sehir": "İstanbul (Ii)",
+      "hayalet_skoru": 0.19,
+      "kelime_basi_maliyet": 211.93,
+      "konusma_sayisi": 538,
+      "toplam_kelime": 12929
+    },
+    {
+      "vekil_adi": "MEHMET SATUK BUĞRA KAVUNCU",
+      "parti": "İYİ Parti",
+      "sehir": "İstanbul (Ii)",
+      "hayalet_skoru": 0.22,
+      "kelime_basi_maliyet": 140.15,
+      "konusma_sayisi": 449,
+      "toplam_kelime": 19550
+    },
+    {
+      "vekil_adi": "ERKAN AKÇAY",
+      "parti": "MHP",
+      "sehir": "Manisa",
+      "hayalet_skoru": 0.22,
+      "kelime_basi_maliyet": 163.11,
+      "konusma_sayisi": 454,
+      "toplam_kelime": 16798
+    },
+    {
+      "vekil_adi": "MEHMET BAYKAN",
+      "parti": "AK Parti",
+      "sehir": "Konya",
+      "hayalet_skoru": 0.23,
+      "kelime_basi_maliyet": 188.19,
+      "konusma_sayisi": 435,
+      "toplam_kelime": 14560
+    },
+    {
+      "vekil_adi": "SÜMEYYE BOZ",
+      "parti": "DEM Parti",
+      "sehir": "Muş",
+      "hayalet_skoru": 0.24,
+      "kelime_basi_maliyet": 280.91,
+      "konusma_sayisi": 418,
+      "toplam_kelime": 9754
+    },
+    {
+      "vekil_adi": "NURTEN YONTAR",
+      "parti": "CHP",
+      "sehir": "Tekirdağ",
+      "hayalet_skoru": 0.27,
+      "kelime_basi_maliyet": 148.82,
+      "konusma_sayisi": 365,
+      "toplam_kelime": 18412
+    },
+    {
+      "vekil_adi": "SERKAN SARI",
+      "parti": "CHP",
+      "sehir": "Balıkesir",
+      "hayalet_skoru": 0.27,
+      "kelime_basi_maliyet": 193.46,
+      "konusma_sayisi": 366,
+      "toplam_kelime": 14163
+    },
+    {
+      "vekil_adi": "ERHAN USTA",
+      "parti": "İYİ Parti",
+      "sehir": "Samsun",
+      "hayalet_skoru": 0.28,
+      "kelime_basi_maliyet": 208.73,
+      "konusma_sayisi": 352,
+      "toplam_kelime": 13127
+    },
+    {
+      "vekil_adi": "BURCU KÖKSAL",
+      "parti": "CHP",
+      "sehir": "Afyonkarahisar",
+      "hayalet_skoru": 0.28,
+      "kelime_basi_maliyet": 265.12,
+      "konusma_sayisi": 362,
+      "toplam_kelime": 10335
+    }
+  ],
+  "parti_bazli": [
+    {
+      "parti": "AK Parti",
+      "vekil_sayisi": 268,
+      "ortalama_hayalet_skoru": 63.65,
+      "ort_kelime_basi_maliyet": 1596891.18,
+      "parti_toplam_kelime": 150843,
+      "sifir_konusmaci_sayisi": 155
+    },
+    {
+      "parti": "CHP",
+      "vekil_sayisi": 169,
+      "ortalama_hayalet_skoru": 53.56,
+      "ort_kelime_basi_maliyet": 1384293.56,
+      "parti_toplam_kelime": 449880,
+      "sifir_konusmaci_sayisi": 85
+    },
+    {
+      "parti": "DEM Parti",
+      "vekil_sayisi": 61,
+      "ortalama_hayalet_skoru": 60.67,
+      "ort_kelime_basi_maliyet": 1581584.52,
+      "parti_toplam_kelime": 121234,
+      "sifir_konusmaci_sayisi": 35
+    },
+    {
+      "parti": "MHP",
+      "vekil_sayisi": 50,
+      "ortalama_hayalet_skoru": 62.29,
+      "ort_kelime_basi_maliyet": 1601811.29,
+      "parti_toplam_kelime": 29607,
+      "sifir_konusmaci_sayisi": 29
+    },
+    {
+      "parti": "TİP",
+      "vekil_sayisi": 4,
+      "ortalama_hayalet_skoru": 62.98,
+      "ort_kelime_basi_maliyet": 1398094.02,
+      "parti_toplam_kelime": 1012,
+      "sifir_konusmaci_sayisi": 2
+    },
+    {
+      "parti": "Yeniden Refah",
+      "vekil_sayisi": 5,
+      "ortalama_hayalet_skoru": 63.74,
+      "ort_kelime_basi_maliyet": 1650086.56,
+      "parti_toplam_kelime": 4306,
+      "sifir_konusmaci_sayisi": 3
+    },
+    {
+      "parti": "İYİ Parti",
+      "vekil_sayisi": 43,
+      "ortalama_hayalet_skoru": 38.34,
+      "ort_kelime_basi_maliyet": 960834.39,
+      "parti_toplam_kelime": 168401,
+      "sifir_konusmaci_sayisi": 15
+    }
+  ],
+  "cografi": [
+    {
+      "sehir": "Sinop",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 100.0,
+      "ort_konusma": 0.0
+    },
+    {
+      "sehir": "Kilis",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 100.0,
+      "ort_konusma": 0.0
+    },
+    {
+      "sehir": "Uşak",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 100.0,
+      "ort_konusma": 0.0
+    },
+    {
+      "sehir": "Niğde",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 100.0,
+      "ort_konusma": 0.0
+    },
+    {
+      "sehir": "Kırşehir",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 100.0,
+      "ort_konusma": 0.0
+    },
+    {
+      "sehir": "Denizli",
+      "vekil_sayisi": 7,
+      "ort_hayalet_skoru": 85.89,
+      "ort_konusma": 11.43
+    },
+    {
+      "sehir": "Malatya",
+      "vekil_sayisi": 6,
+      "ort_hayalet_skoru": 83.72,
+      "ort_konusma": 7.0
+    },
+    {
+      "sehir": "Trabzon",
+      "vekil_sayisi": 6,
+      "ort_hayalet_skoru": 83.43,
+      "ort_konusma": 29.17
+    },
+    {
+      "sehir": "Yalova",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 83.33,
+      "ort_konusma": 0.33
+    },
+    {
+      "sehir": "Kütahya",
+      "vekil_sayisi": 5,
+      "ort_hayalet_skoru": 81.67,
+      "ort_konusma": 2.2
+    },
+    {
+      "sehir": "Şanlıurfa",
+      "vekil_sayisi": 14,
+      "ort_hayalet_skoru": 80.09,
+      "ort_konusma": 80.07
+    },
+    {
+      "sehir": "Sakarya",
+      "vekil_sayisi": 8,
+      "ort_hayalet_skoru": 77.14,
+      "ort_konusma": 5.0
+    },
+    {
+      "sehir": "Giresun",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 76.14,
+      "ort_konusma": 5.25
+    },
+    {
+      "sehir": "Ağrı",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 75.81,
+      "ort_konusma": 7.5
+    },
+    {
+      "sehir": "Çankırı",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 75.0,
+      "ort_konusma": 0.5
+    },
+    {
+      "sehir": "Ankara (Ii)",
+      "vekil_sayisi": 11,
+      "ort_hayalet_skoru": 74.13,
+      "ort_konusma": 53.0
+    },
+    {
+      "sehir": "Mersin",
+      "vekil_sayisi": 13,
+      "ort_hayalet_skoru": 73.59,
+      "ort_konusma": 17.46
+    },
+    {
+      "sehir": "Kocaeli",
+      "vekil_sayisi": 14,
+      "ort_hayalet_skoru": 73.08,
+      "ort_konusma": 15.43
+    },
+    {
+      "sehir": "Hatay",
+      "vekil_sayisi": 11,
+      "ort_hayalet_skoru": 71.57,
+      "ort_konusma": 9.36
+    },
+    {
+      "sehir": "İstanbul (I)",
+      "vekil_sayisi": 35,
+      "ort_hayalet_skoru": 70.97,
+      "ort_konusma": 89.34
+    },
+    {
+      "sehir": "Kastamonu",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 70.0,
+      "ort_konusma": 3.0
+    },
+    {
+      "sehir": "Bitlis",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 69.7,
+      "ort_konusma": 3.33
+    },
+    {
+      "sehir": "Düzce",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 67.95,
+      "ort_konusma": 8.33
+    },
+    {
+      "sehir": "Karabük",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 67.54,
+      "ort_konusma": 12.33
+    },
+    {
+      "sehir": "Rize",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 67.46,
+      "ort_konusma": 13.67
+    },
+    {
+      "sehir": "Erzurum",
+      "vekil_sayisi": 6,
+      "ort_hayalet_skoru": 67.23,
+      "ort_konusma": 145.67
+    },
+    {
+      "sehir": "Kırklareli",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 67.23,
+      "ort_konusma": 19.33
+    },
+    {
+      "sehir": "Amasya",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 67.13,
+      "ort_konusma": 23.67
+    },
+    {
+      "sehir": "Bingöl",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 67.08,
+      "ort_konusma": 26.33
+    },
+    {
+      "sehir": "Mardin",
+      "vekil_sayisi": 6,
+      "ort_hayalet_skoru": 67.02,
+      "ort_konusma": 41.67
+    },
+    {
+      "sehir": "Batman",
+      "vekil_sayisi": 5,
+      "ort_hayalet_skoru": 66.93,
+      "ort_konusma": 15.6
+    },
+    {
+      "sehir": "Hakkâri",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 66.84,
+      "ort_konusma": 65.67
+    },
+    {
+      "sehir": "Muş",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 66.75,
+      "ort_konusma": 139.33
+    },
+    {
+      "sehir": "Kahramanmaraş",
+      "vekil_sayisi": 8,
+      "ort_hayalet_skoru": 65.84,
+      "ort_konusma": 8.38
+    },
+    {
+      "sehir": "Van",
+      "vekil_sayisi": 8,
+      "ort_hayalet_skoru": 65.51,
+      "ort_konusma": 9.5
+    },
+    {
+      "sehir": "Ordu",
+      "vekil_sayisi": 6,
+      "ort_hayalet_skoru": 64.09,
+      "ort_konusma": 14.0
+    },
+    {
+      "sehir": "Manisa",
+      "vekil_sayisi": 10,
+      "ort_hayalet_skoru": 63.58,
+      "ort_konusma": 63.6
+    },
+    {
+      "sehir": "Ankara (I)",
+      "vekil_sayisi": 13,
+      "ort_hayalet_skoru": 63.06,
+      "ort_konusma": 8.0
+    },
+    {
+      "sehir": "Diyarbakır",
+      "vekil_sayisi": 12,
+      "ort_hayalet_skoru": 61.85,
+      "ort_konusma": 17.17
+    },
+    {
+      "sehir": "İstanbul (Iii)",
+      "vekil_sayisi": 36,
+      "ort_hayalet_skoru": 60.7,
+      "ort_konusma": 52.86
+    },
+    {
+      "sehir": "Isparta",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 60.6,
+      "ort_konusma": 3.0
+    },
+    {
+      "sehir": "İzmir (Ii)",
+      "vekil_sayisi": 14,
+      "ort_hayalet_skoru": 60.05,
+      "ort_konusma": 19.71
+    },
+    {
+      "sehir": "Yozgat",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 58.86,
+      "ort_konusma": 12.0
+    },
+    {
+      "sehir": "Eskişehir",
+      "vekil_sayisi": 6,
+      "ort_hayalet_skoru": 57.19,
+      "ort_konusma": 7.33
+    },
+    {
+      "sehir": "Adana",
+      "vekil_sayisi": 15,
+      "ort_hayalet_skoru": 56.91,
+      "ort_konusma": 29.13
+    },
+    {
+      "sehir": "Gaziantep",
+      "vekil_sayisi": 14,
+      "ort_hayalet_skoru": 56.74,
+      "ort_konusma": 17.29
+    },
+    {
+      "sehir": "İstanbul (Ii)",
+      "vekil_sayisi": 27,
+      "ort_hayalet_skoru": 55.39,
+      "ort_konusma": 52.37
+    },
+    {
+      "sehir": "Ardahan",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 54.16,
+      "ort_konusma": 5.5
+    },
+    {
+      "sehir": "Artvin",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 53.57,
+      "ort_konusma": 6.5
+    },
+    {
+      "sehir": "Aksaray",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 52.85,
+      "ort_konusma": 19.75
+    },
+    {
+      "sehir": "Kırıkkale",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 52.78,
+      "ort_konusma": 1.67
+    },
+    {
+      "sehir": "Nevşehir",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 51.96,
+      "ort_konusma": 5.67
+    },
+    {
+      "sehir": "Gümüşhane",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 51.92,
+      "ort_konusma": 12.5
+    },
+    {
+      "sehir": "Antalya",
+      "vekil_sayisi": 17,
+      "ort_hayalet_skoru": 51.55,
+      "ort_konusma": 20.88
+    },
+    {
+      "sehir": "Çanakkale",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 51.01,
+      "ort_konusma": 25.25
+    },
+    {
+      "sehir": "Çorum",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 50.84,
+      "ort_konusma": 175.5
+    },
+    {
+      "sehir": "Tekirdağ",
+      "vekil_sayisi": 8,
+      "ort_hayalet_skoru": 50.82,
+      "ort_konusma": 71.12
+    },
+    {
+      "sehir": "Bilecik",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 50.76,
+      "ort_konusma": 32.5
+    },
+    {
+      "sehir": "Osmaniye",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 50.64,
+      "ort_konusma": 42.25
+    },
+    {
+      "sehir": "Kars",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 50.45,
+      "ort_konusma": 24.67
+    },
+    {
+      "sehir": "Bartın",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 50.34,
+      "ort_konusma": 74.5
+    },
+    {
+      "sehir": "Tokat",
+      "vekil_sayisi": 5,
+      "ort_hayalet_skoru": 48.97,
+      "ort_konusma": 7.8
+    },
+    {
+      "sehir": "Balıkesir",
+      "vekil_sayisi": 9,
+      "ort_hayalet_skoru": 48.69,
+      "ort_konusma": 160.22
+    },
+    {
+      "sehir": "Samsun",
+      "vekil_sayisi": 9,
+      "ort_hayalet_skoru": 47.07,
+      "ort_konusma": 55.22
+    },
+    {
+      "sehir": "İzmir (I)",
+      "vekil_sayisi": 14,
+      "ort_hayalet_skoru": 45.42,
+      "ort_konusma": 62.71
+    },
+    {
+      "sehir": "Muğla",
+      "vekil_sayisi": 7,
+      "ort_hayalet_skoru": 45.13,
+      "ort_konusma": 128.71
+    },
+    {
+      "sehir": "Bolu",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 44.7,
+      "ort_konusma": 4.33
+    },
+    {
+      "sehir": "Konya",
+      "vekil_sayisi": 15,
+      "ort_hayalet_skoru": 44.35,
+      "ort_konusma": 51.93
+    },
+    {
+      "sehir": "Kayseri",
+      "vekil_sayisi": 10,
+      "ort_hayalet_skoru": 44.21,
+      "ort_konusma": 17.8
+    },
+    {
+      "sehir": "Burdur",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 42.65,
+      "ort_konusma": 12.0
+    },
+    {
+      "sehir": "Aydın",
+      "vekil_sayisi": 8,
+      "ort_hayalet_skoru": 42.42,
+      "ort_konusma": 40.88
+    },
+    {
+      "sehir": "Adıyaman",
+      "vekil_sayisi": 5,
+      "ort_hayalet_skoru": 41.56,
+      "ort_konusma": 36.6
+    },
+    {
+      "sehir": "Karaman",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 41.27,
+      "ort_konusma": 6.0
+    },
+    {
+      "sehir": "Bursa (I)",
+      "vekil_sayisi": 10,
+      "ort_hayalet_skoru": 39.02,
+      "ort_konusma": 103.2
+    },
+    {
+      "sehir": "Bursa (Ii)",
+      "vekil_sayisi": 10,
+      "ort_hayalet_skoru": 38.51,
+      "ort_konusma": 41.6
+    },
+    {
+      "sehir": "Ankara (Iii)",
+      "vekil_sayisi": 12,
+      "ort_hayalet_skoru": 37.57,
+      "ort_konusma": 34.08
+    },
+    {
+      "sehir": "Edirne",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 35.28,
+      "ort_konusma": 7.5
+    },
+    {
+      "sehir": "Afyonkarahisar",
+      "vekil_sayisi": 6,
+      "ort_hayalet_skoru": 35.12,
+      "ort_konusma": 78.5
+    },
+    {
+      "sehir": "Şırnak",
+      "vekil_sayisi": 4,
+      "ort_hayalet_skoru": 32.86,
+      "ort_konusma": 143.5
+    },
+    {
+      "sehir": "Zonguldak",
+      "vekil_sayisi": 5,
+      "ort_hayalet_skoru": 24.94,
+      "ort_konusma": 33.2
+    },
+    {
+      "sehir": "Sivas",
+      "vekil_sayisi": 5,
+      "ort_hayalet_skoru": 24.86,
+      "ort_konusma": 39.2
+    },
+    {
+      "sehir": "Elazığ",
+      "vekil_sayisi": 5,
+      "ort_hayalet_skoru": 23.23,
+      "ort_konusma": 77.4
+    },
+    {
+      "sehir": "Siirt",
+      "vekil_sayisi": 3,
+      "ort_hayalet_skoru": 10.72,
+      "ort_konusma": 72.67
+    },
+    {
+      "sehir": "Iğdır",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 6.78,
+      "ort_konusma": 18.0
+    },
+    {
+      "sehir": "Bayburt",
+      "vekil_sayisi": 1,
+      "ort_hayalet_skoru": 6.67,
+      "ort_konusma": 14.0
+    },
+    {
+      "sehir": "Erzincan",
+      "vekil_sayisi": 2,
+      "ort_hayalet_skoru": 1.92,
+      "ort_konusma": 59.5
+    },
+    {
+      "sehir": "Tunceli",
+      "vekil_sayisi": 1,
+      "ort_hayalet_skoru": 1.1,
+      "ort_konusma": 90.0
+    }
+  ],
+  "cinsiyet_bazli": [
+    {
+      "cinsiyet": "Erkek",
+      "vekil_sayisi": 473,
+      "ort_hayalet_skoru": 60.58,
+      "ort_konusma": 36.37
+    },
+    {
+      "cinsiyet": "Kadın",
+      "vekil_sayisi": 127,
+      "ort_hayalet_skoru": 51.12,
+      "ort_konusma": 63.43
+    }
+  ],
+  "istatistikler": {
+    "toplam_vekil": 600,
+    "toplam_konusma": 26308,
+    "toplam_kelime": 925283,
+    "sifir_konusmaci": 324,
+    "ortalama_hayalet_skoru": 58.57
+  }
+}

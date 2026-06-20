@@ -1,0 +1,883 @@
+{
+  "parti_tfidf": {
+    "AK Parti": [
+      {
+        "kelime": "niye",
+        "skor": 0.0135
+      },
+      {
+        "kelime": "parti",
+        "skor": 0.0121
+      },
+      {
+        "kelime": "burada",
+        "skor": 0.0111
+      },
+      {
+        "kelime": "genel",
+        "skor": 0.0105
+      },
+      {
+        "kelime": "sıralarından",
+        "skor": 0.0102
+      },
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.0099
+      },
+      {
+        "kelime": "sizin",
+        "skor": 0.0099
+      },
+      {
+        "kelime": "cevap",
+        "skor": 0.0098
+      },
+      {
+        "kelime": "saygıyla",
+        "skor": 0.0095
+      },
+      {
+        "kelime": "hadi",
+        "skor": 0.0094
+      },
+      {
+        "kelime": "zaman",
+        "skor": 0.0091
+      },
+      {
+        "kelime": "böyle",
+        "skor": 0.0081
+      },
+      {
+        "kelime": "yalan",
+        "skor": 0.0078
+      },
+      {
+        "kelime": "sana",
+        "skor": 0.0077
+      },
+      {
+        "kelime": "allah",
+        "skor": 0.0076
+      }
+    ],
+    "CHP": [
+      {
+        "kelime": "burada",
+        "skor": 0.0117
+      },
+      {
+        "kelime": "niye",
+        "skor": 0.0105
+      },
+      {
+        "kelime": "sıralarından",
+        "skor": 0.0105
+      },
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.0105
+      },
+      {
+        "kelime": "parti",
+        "skor": 0.0103
+      },
+      {
+        "kelime": "saygıyla",
+        "skor": 0.0103
+      },
+      {
+        "kelime": "ilgili",
+        "skor": 0.0102
+      },
+      {
+        "kelime": "genel",
+        "skor": 0.0097
+      },
+      {
+        "kelime": "zaman",
+        "skor": 0.0093
+      },
+      {
+        "kelime": "bakan",
+        "skor": 0.0086
+      },
+      {
+        "kelime": "alkışlar",
+        "skor": 0.0084
+      },
+      {
+        "kelime": "önce",
+        "skor": 0.0084
+      },
+      {
+        "kelime": "sizin",
+        "skor": 0.0083
+      },
+      {
+        "kelime": "bunu",
+        "skor": 0.0082
+      },
+      {
+        "kelime": "şimdi",
+        "skor": 0.0078
+      }
+    ],
+    "DEM Parti": [
+      {
+        "kelime": "sizin",
+        "skor": 0.0133
+      },
+      {
+        "kelime": "parti",
+        "skor": 0.013
+      },
+      {
+        "kelime": "bakan",
+        "skor": 0.013
+      },
+      {
+        "kelime": "sıralarından",
+        "skor": 0.0115
+      },
+      {
+        "kelime": "bunu",
+        "skor": 0.0109
+      },
+      {
+        "kelime": "kürt",
+        "skor": 0.0104
+      },
+      {
+        "kelime": "burada",
+        "skor": 0.0098
+      },
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.0093
+      },
+      {
+        "kelime": "saygıyla",
+        "skor": 0.0093
+      },
+      {
+        "kelime": "böyle",
+        "skor": 0.0085
+      },
+      {
+        "kelime": "cevap",
+        "skor": 0.0081
+      },
+      {
+        "kelime": "niye",
+        "skor": 0.0081
+      },
+      {
+        "kelime": "alkışlar",
+        "skor": 0.008
+      },
+      {
+        "kelime": "devam",
+        "skor": 0.0078
+      },
+      {
+        "kelime": "genel",
+        "skor": 0.0078
+      }
+    ],
+    "MHP": [
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.0325
+      },
+      {
+        "kelime": "saygıyla",
+        "skor": 0.0289
+      },
+      {
+        "kelime": "hareket",
+        "skor": 0.0275
+      },
+      {
+        "kelime": "milliyetçi",
+        "skor": 0.0271
+      },
+      {
+        "kelime": "partisi",
+        "skor": 0.0268
+      },
+      {
+        "kelime": "türk",
+        "skor": 0.024
+      },
+      {
+        "kelime": "almış",
+        "skor": 0.0227
+      },
+      {
+        "kelime": "teklifi",
+        "skor": 0.0224
+      },
+      {
+        "kelime": "genel",
+        "skor": 0.0221
+      },
+      {
+        "kelime": "grubu",
+        "skor": 0.0211
+      },
+      {
+        "kelime": "aziz",
+        "skor": 0.0194
+      },
+      {
+        "kelime": "üzerine",
+        "skor": 0.0193
+      },
+      {
+        "kelime": "kanun",
+        "skor": 0.0164
+      },
+      {
+        "kelime": "kurulu",
+        "skor": 0.0163
+      },
+      {
+        "kelime": "bulunmaktayım",
+        "skor": 0.0158
+      }
+    ],
+    "TİP": [
+      {
+        "kelime": "anayasa",
+        "skor": 0.0786
+      },
+      {
+        "kelime": "ödedin",
+        "skor": 0.0629
+      },
+      {
+        "kelime": "vergi",
+        "skor": 0.0629
+      },
+      {
+        "kelime": "para",
+        "skor": 0.0603
+      },
+      {
+        "kelime": "doğru",
+        "skor": 0.0572
+      },
+      {
+        "kelime": "aykırı",
+        "skor": 0.0544
+      },
+      {
+        "kelime": "atalay",
+        "skor": 0.054
+      },
+      {
+        "kelime": "büyük",
+        "skor": 0.0449
+      },
+      {
+        "kelime": "adalet",
+        "skor": 0.0442
+      },
+      {
+        "kelime": "yapın",
+        "skor": 0.0412
+      },
+      {
+        "kelime": "bakan",
+        "skor": 0.0401
+      },
+      {
+        "kelime": "ederken",
+        "skor": 0.0394
+      },
+      {
+        "kelime": "devam",
+        "skor": 0.0394
+      },
+      {
+        "kelime": "bağlıyor",
+        "skor": 0.0378
+      },
+      {
+        "kelime": "usul",
+        "skor": 0.0376
+      }
+    ],
+    "Yeniden Refah": [
+      {
+        "kelime": "iklim",
+        "skor": 0.0462
+      },
+      {
+        "kelime": "diyor",
+        "skor": 0.0443
+      },
+      {
+        "kelime": "ediyorum",
+        "skor": 0.0423
+      },
+      {
+        "kelime": "klim",
+        "skor": 0.0397
+      },
+      {
+        "kelime": "büyük",
+        "skor": 0.0389
+      },
+      {
+        "kelime": "karbon",
+        "skor": 0.0341
+      },
+      {
+        "kelime": "srail",
+        "skor": 0.0328
+      },
+      {
+        "kelime": "dünya",
+        "skor": 0.0317
+      },
+      {
+        "kelime": "kanunu",
+        "skor": 0.0304
+      },
+      {
+        "kelime": "yüzde",
+        "skor": 0.0298
+      },
+      {
+        "kelime": "gazze",
+        "skor": 0.0292
+      },
+      {
+        "kelime": "diye",
+        "skor": 0.0286
+      },
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.0282
+      },
+      {
+        "kelime": "hepinizi",
+        "skor": 0.0275
+      },
+      {
+        "kelime": "muhabbetle",
+        "skor": 0.0275
+      }
+    ],
+    "İYİ Parti": [
+      {
+        "kelime": "parti",
+        "skor": 0.0185
+      },
+      {
+        "kelime": "saygıyla",
+        "skor": 0.0134
+      },
+      {
+        "kelime": "burada",
+        "skor": 0.0125
+      },
+      {
+        "kelime": "türk",
+        "skor": 0.0122
+      },
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.0121
+      },
+      {
+        "kelime": "ilgili",
+        "skor": 0.0113
+      },
+      {
+        "kelime": "böyle",
+        "skor": 0.0111
+      },
+      {
+        "kelime": "ediyorum",
+        "skor": 0.0109
+      },
+      {
+        "kelime": "almış",
+        "skor": 0.0107
+      },
+      {
+        "kelime": "cevap",
+        "skor": 0.0107
+      },
+      {
+        "kelime": "genel",
+        "skor": 0.0103
+      },
+      {
+        "kelime": "üzerine",
+        "skor": 0.0103
+      },
+      {
+        "kelime": "kanun",
+        "skor": 0.0101
+      },
+      {
+        "kelime": "maddesi",
+        "skor": 0.0098
+      },
+      {
+        "kelime": "sizin",
+        "skor": 0.0097
+      }
+    ]
+  },
+  "hayalet_vs_aktif": {
+    "hayalet_vekil_sayisi": 95,
+    "aktif_vekil_sayisi": 89,
+    "hayalet_top_kelimeler": [
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.0521
+      },
+      {
+        "kelime": "saygıyla",
+        "skor": 0.0486
+      },
+      {
+        "kelime": "almış",
+        "skor": 0.0376
+      },
+      {
+        "kelime": "genel",
+        "skor": 0.0348
+      },
+      {
+        "kelime": "kanun",
+        "skor": 0.0316
+      },
+      {
+        "kelime": "üzerine",
+        "skor": 0.0286
+      },
+      {
+        "kelime": "kurulu",
+        "skor": 0.0275
+      },
+      {
+        "kelime": "partisi",
+        "skor": 0.0274
+      },
+      {
+        "kelime": "teklifi",
+        "skor": 0.0272
+      },
+      {
+        "kelime": "aziz",
+        "skor": 0.0262
+      },
+      {
+        "kelime": "bulunuyorum",
+        "skor": 0.0258
+      },
+      {
+        "kelime": "türk",
+        "skor": 0.0231
+      },
+      {
+        "kelime": "yüce",
+        "skor": 0.0227
+      },
+      {
+        "kelime": "bulunmaktayım",
+        "skor": 0.0226
+      },
+      {
+        "kelime": "kanunu",
+        "skor": 0.0224
+      },
+      {
+        "kelime": "bizleri",
+        "skor": 0.0206
+      },
+      {
+        "kelime": "kıymetli",
+        "skor": 0.0204
+      },
+      {
+        "kelime": "milletimizi",
+        "skor": 0.0201
+      },
+      {
+        "kelime": "gazi",
+        "skor": 0.0198
+      },
+      {
+        "kelime": "izleyen",
+        "skor": 0.0187
+      }
+    ],
+    "aktif_top_kelimeler": [
+      {
+        "kelime": "parti",
+        "skor": 0.0122
+      },
+      {
+        "kelime": "burada",
+        "skor": 0.0119
+      },
+      {
+        "kelime": "niye",
+        "skor": 0.0111
+      },
+      {
+        "kelime": "sıralarından",
+        "skor": 0.0101
+      },
+      {
+        "kelime": "sizin",
+        "skor": 0.0099
+      },
+      {
+        "kelime": "ilgili",
+        "skor": 0.0092
+      },
+      {
+        "kelime": "zaman",
+        "skor": 0.0091
+      },
+      {
+        "kelime": "cevap",
+        "skor": 0.0088
+      },
+      {
+        "kelime": "bunu",
+        "skor": 0.0088
+      },
+      {
+        "kelime": "genel",
+        "skor": 0.0083
+      },
+      {
+        "kelime": "böyle",
+        "skor": 0.0083
+      },
+      {
+        "kelime": "bakan",
+        "skor": 0.0083
+      },
+      {
+        "kelime": "önce",
+        "skor": 0.0078
+      },
+      {
+        "kelime": "şimdi",
+        "skor": 0.0074
+      },
+      {
+        "kelime": "saygıyla",
+        "skor": 0.0074
+      },
+      {
+        "kelime": "alkışlar",
+        "skor": 0.0073
+      },
+      {
+        "kelime": "size",
+        "skor": 0.0071
+      },
+      {
+        "kelime": "selamlıyorum",
+        "skor": 0.007
+      },
+      {
+        "kelime": "devam",
+        "skor": 0.007
+      },
+      {
+        "kelime": "diye",
+        "skor": 0.0069
+      }
+    ]
+  },
+  "kelime_cesitliligi": {
+    "aciklama": "Type-Token Ratio: benzersiz_kelime / toplam_kelime (0-1, yüksek = zengin dil)",
+    "ort_ttr_hayalet_grup": 0.6959,
+    "ort_ttr_aktif_grup": 0.495,
+    "en_zengin_dil_10": [
+      {
+        "vekil_adi": "OĞUZ ÜÇÜNCÜ",
+        "parti": "AK Parti",
+        "ttr": 0.9252,
+        "konusma_sayisi": 10.0,
+        "hayalet_skoru": 9.09
+      },
+      {
+        "vekil_adi": "ORHAN KIRCALI",
+        "parti": "AK Parti",
+        "ttr": 0.8966,
+        "konusma_sayisi": 11.0,
+        "hayalet_skoru": 8.33
+      },
+      {
+        "vekil_adi": "SEVAN SIVACIOĞLU",
+        "parti": "AK Parti",
+        "ttr": 0.888,
+        "konusma_sayisi": 3.0,
+        "hayalet_skoru": 25.0
+      },
+      {
+        "vekil_adi": "AHMET ÖNAL",
+        "parti": "CHP",
+        "ttr": 0.8857,
+        "konusma_sayisi": 2.0,
+        "hayalet_skoru": 33.33
+      },
+      {
+        "vekil_adi": "HAKAN AKSU",
+        "parti": "AK Parti",
+        "ttr": 0.8824,
+        "konusma_sayisi": 6.0,
+        "hayalet_skoru": 14.29
+      },
+      {
+        "vekil_adi": "OĞUZ KAAN SALICI",
+        "parti": "CHP",
+        "ttr": 0.8817,
+        "konusma_sayisi": 13.0,
+        "hayalet_skoru": 7.14
+      },
+      {
+        "vekil_adi": "DERYA AYAYDIN",
+        "parti": "AK Parti",
+        "ttr": 0.8681,
+        "konusma_sayisi": 7.0,
+        "hayalet_skoru": 12.5
+      },
+      {
+        "vekil_adi": "SELMAN OĞUZHAN ESER",
+        "parti": "AK Parti",
+        "ttr": 0.863,
+        "konusma_sayisi": 5.0,
+        "hayalet_skoru": 16.67
+      },
+      {
+        "vekil_adi": "YILDIZ KONAL SÜSLÜ",
+        "parti": "AK Parti",
+        "ttr": 0.8538,
+        "konusma_sayisi": 10.0,
+        "hayalet_skoru": 9.09
+      },
+      {
+        "vekil_adi": "YAKUP OTGÖZ",
+        "parti": "AK Parti",
+        "ttr": 0.8503,
+        "konusma_sayisi": 7.0,
+        "hayalet_skoru": 12.5
+      }
+    ],
+    "en_tekrarci_dil_10": [
+      {
+        "vekil_adi": "MUSTAFA KALAYCI",
+        "parti": "MHP",
+        "ttr": 0.1774,
+        "konusma_sayisi": 26.0,
+        "hayalet_skoru": 3.7
+      },
+      {
+        "vekil_adi": "GÖKHAN GÜNAYDIN",
+        "parti": "CHP",
+        "ttr": 0.25,
+        "konusma_sayisi": 2692.0,
+        "hayalet_skoru": 0.04
+      },
+      {
+        "vekil_adi": "AHMET ÖZYÜREK",
+        "parti": "MHP",
+        "ttr": 0.2877,
+        "konusma_sayisi": 12.0,
+        "hayalet_skoru": 7.69
+      },
+      {
+        "vekil_adi": "BÜLENT KAYA",
+        "parti": "CHP",
+        "ttr": 0.2943,
+        "konusma_sayisi": 1356.0,
+        "hayalet_skoru": 0.07
+      },
+      {
+        "vekil_adi": "EKREM GÖKAY YÜKSEL",
+        "parti": "MHP",
+        "ttr": 0.2963,
+        "konusma_sayisi": 8.0,
+        "hayalet_skoru": 11.11
+      },
+      {
+        "vekil_adi": "MAHMUT TANAL",
+        "parti": "CHP",
+        "ttr": 0.3075,
+        "konusma_sayisi": 1031.0,
+        "hayalet_skoru": 0.1
+      },
+      {
+        "vekil_adi": "MUSTAFA ERDEM",
+        "parti": "CHP",
+        "ttr": 0.3092,
+        "konusma_sayisi": 22.0,
+        "hayalet_skoru": 4.35
+      },
+      {
+        "vekil_adi": "TURHAN ÇÖMEZ",
+        "parti": "İYİ Parti",
+        "ttr": 0.3142,
+        "konusma_sayisi": 1007.0,
+        "hayalet_skoru": 0.1
+      },
+      {
+        "vekil_adi": "OSMAN GÖKÇEK",
+        "parti": "AK Parti",
+        "ttr": 0.331,
+        "konusma_sayisi": 552.0,
+        "hayalet_skoru": 0.18
+      },
+      {
+        "vekil_adi": "SELÇUK ÖZDAĞ",
+        "parti": "CHP",
+        "ttr": 0.3371,
+        "konusma_sayisi": 710.0,
+        "hayalet_skoru": 0.14
+      }
+    ]
+  },
+  "genel_top30_kelime": [
+    {
+      "kelime": "parti",
+      "frekans": 3309
+    },
+    {
+      "kelime": "sıralarından",
+      "frekans": 2930
+    },
+    {
+      "kelime": "burada",
+      "frekans": 2428
+    },
+    {
+      "kelime": "alkışlar",
+      "frekans": 2250
+    },
+    {
+      "kelime": "bunu",
+      "frekans": 1920
+    },
+    {
+      "kelime": "ilgili",
+      "frekans": 1858
+    },
+    {
+      "kelime": "genel",
+      "frekans": 1810
+    },
+    {
+      "kelime": "bugün",
+      "frekans": 1798
+    },
+    {
+      "kelime": "büyük",
+      "frekans": 1797
+    },
+    {
+      "kelime": "selamlıyorum",
+      "frekans": 1680
+    },
+    {
+      "kelime": "saygıyla",
+      "frekans": 1675
+    },
+    {
+      "kelime": "devam",
+      "frekans": 1673
+    },
+    {
+      "kelime": "zaman",
+      "frekans": 1655
+    },
+    {
+      "kelime": "önce",
+      "frekans": 1608
+    },
+    {
+      "kelime": "şimdi",
+      "frekans": 1556
+    },
+    {
+      "kelime": "yüzde",
+      "frekans": 1490
+    },
+    {
+      "kelime": "sizin",
+      "frekans": 1423
+    },
+    {
+      "kelime": "böyle",
+      "frekans": 1376
+    },
+    {
+      "kelime": "aynı",
+      "frekans": 1358
+    },
+    {
+      "kelime": "diye",
+      "frekans": 1355
+    },
+    {
+      "kelime": "niye",
+      "frekans": 1307
+    },
+    {
+      "kelime": "şekilde",
+      "frekans": 1296
+    },
+    {
+      "kelime": "bizim",
+      "frekans": 1292
+    },
+    {
+      "kelime": "sadece",
+      "frekans": 1292
+    },
+    {
+      "kelime": "bütün",
+      "frekans": 1281
+    },
+    {
+      "kelime": "türk",
+      "frekans": 1212
+    },
+    {
+      "kelime": "ediyorum",
+      "frekans": 1182
+    },
+    {
+      "kelime": "bakın",
+      "frekans": 1129
+    },
+    {
+      "kelime": "olduğu",
+      "frekans": 1117
+    },
+    {
+      "kelime": "karşı",
+      "frekans": 1090
+    }
+  ],
+  "meta": {
+    "toplam_konusma_analiz_edilen": 24802,
+    "hayalet_esik": "1-10 konuşma (sessiz ama metni olan vekiller)",
+    "aktif_esik": "> 50 konuşma (çok konuşan vekiller)",
+    "yontem": "TF-IDF (sklearn), Type-Token Ratio"
+  }
+}

@@ -1,0 +1,75 @@
+============================================================
+TBMM 28. DÖNEM — TÜM TUTANAK SCRAPER
+============================================================
+Toplam birleşim: 342
+HTML cache: C:\Users\datti\Desktop\401\ZEYNEP\html_cache
+
+
+📅 Yasama Yılı 1 (18 birleşim)
+  [1/18] YY1 B18: 49 konuşma (toplam: 49)
+  [10/18] YY1 B9: 78 konuşma (toplam: 974)
+
+📅 Yasama Yılı 2 (114 birleşim)
+  [1/114] YY2 B114: 164 konuşma (toplam: 1,651)
+  [10/114] YY2 B105: 188 konuşma (toplam: 3,369)
+  [20/114] YY2 B95: 118 konuşma (toplam: 4,760)
+  [30/114] YY2 B85: 312 konuşma (toplam: 6,431)
+  [40/114] YY2 B75: 317 konuşma (toplam: 8,738)
+  [50/114] YY2 B65: 586 konuşma (toplam: 10,348)
+  [60/114] YY2 B55: 249 konuşma (toplam: 11,616)
+  [70/114] YY2 B45: 74 konuşma (toplam: 12,673)
+  [80/114] YY2 B35: 37 konuşma (toplam: 15,398)
+  [90/114] YY2 B25: 173 konuşma (toplam: 17,643)
+  [100/114] YY2 B15: 166 konuşma (toplam: 19,624)
+  [110/114] YY2 B5: 114 konuşma (toplam: 21,464)
+
+📅 Yasama Yılı 3 (114 birleşim)
+  [1/114] YY3 B114: 32 konuşma (toplam: 21,848)
+  [10/114] YY3 B105: 106 konuşma (toplam: 23,539)
+  [20/114] YY3 B95: 0 konuşma (toplam: 24,678)
+  [30/114] YY3 B85: 100 konuşma (toplam: 25,731)
+  [40/114] YY3 B75: 0 konuşma (toplam: 26,418)
+  [50/114] YY3 B65: 168 konuşma (toplam: 27,986)
+  [60/114] YY3 B55: 64 konuşma (toplam: 29,270)
+  [70/114] YY3 B45: 218 konuşma (toplam: 30,467)
+  [80/114] YY3 B35: 558 konuşma (toplam: 32,777)
+  [90/114] YY3 B25: 92 konuşma (toplam: 35,244)
+  [100/114] YY3 B15: 185 konuşma (toplam: 37,128)
+  [110/114] YY3 B5: 151 konuşma (toplam: 38,353)
+
+📅 Yasama Yılı 4 (96 birleşim)
+  [1/96] UUID ecd043c4... CDN URL alınamadı
+  [2/96] UUID a0c01001... CDN URL alınamadı
+  [3/96] UUID dc54bf60... CDN URL alınamadı
+  [4/96] UUID 19559c97... CDN URL alınamadı
+  [5/96] UUID 832324d0... CDN URL alınamadı
+  [6/96] UUID 00ab8b1f... CDN URL alınamadı
+  [7/96] UUID 647d911a... CDN URL alınamadı
+  [8/96] UUID 20a6eced... CDN URL alınamadı
+  [9/96] UUID 4ffedfef... CDN URL alınamadı
+  [10/96] UUID 588f4d21... CDN URL alınamadı
+  [11/96] UUID ed062e9f... CDN URL alınamadı
+  [12/96] UUID af613e80... CDN URL alınamadı
+  [13/96] UUID c7ec6ea5... CDN URL alınamadı
+  [14/96] UUID 68ea6137... CDN URL alınamadı
+  [15/96] UUID a5626887... CDN URL alınamadı
+  [16/96] UUID 4e42f2fc... CDN URL alınamadı
+  [17/96] UUID ab1cde1d... CDN URL alınamadı
+  [18/96] UUID 18209d14... CDN URL alınamadı
+  [19/96] UUID 16c234bb... CDN URL alınamadı
+  [20/96] UUID 4e4f13f8... CDN URL alınamadı
+  [21/96] UUID 874b2b9b... CDN URL alınamadı
+  [30/96] YY4 B67: 120 konuşma (toplam: 39,619)
+  [40/96] YY4 B57: 40 konuşma (toplam: 40,967)
+  [50/96] YY4 B47: 333 konuşma (toplam: 42,183)
+  [60/96] YY4 B37: 180 konuşma (toplam: 44,239)
+  [70/96] YY4 B27: 276 konuşma (toplam: 47,215)
+  [80/96] YY4 B17: 0 konuşma (toplam: 48,302)
+  [90/96] YY4 B7: 160 konuşma (toplam: 49,468)
+
+============================================================
+TAMAMLANDI
+  Ham konuşma:  50,331
+  Benzersiz:    26,363
+  Hata:         21
+  Çıktı:        C:\Users\datti\Desktop\401\ZEYNEP\parsed_speeches_all.csv
